@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Create Account</title>
+
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/register.css">
+</head>
+
+<body>
+
+    <!-- Background Animations -->
+    <div class="background">
+        <div class="glow glow-one"></div>
+        <div class="glow glow-two"></div>
+        <div class="glow glow-three"></div>
+        <div class="grid"></div>
+        <div class="wave wave-one"></div>
+        <div class="wave wave-two"></div>
+        <div class="wave wave-three"></div>
+        <div class="particle p1"></div>
+        <div class="particle p2"></div>
+        <div class="particle p3"></div>
+        <div class="particle p4"></div>
+        <div class="particle p5"></div>
+        <div class="particle p6"></div>
+        <div class="particle p7"></div>
+        <div class="particle p8"></div>
+    </div>
+
+    <!-- Registration Area -->
+    <main class="register-area">
+        <section class="register-card">
+
+            <div class="logo">
+                <div class="logo-shape"></div>
+            </div>
+
+            <h1>Create <span>Account</span></h1>
+            <p class="subtitle">Join us and get started today</p>
+
+            <!-- Message alert container -->
+            <p id="message" style="text-align: center; font-weight: bold; margin-bottom: 10px;"></p>
+
+            <form id="registerForm">
+
+                <!-- Full Name -->
+                <div class="field">
+                    <label for="fullname">Full Name</label>
+                    <div class="input-box">
+                        <input type="text" id="fullname" required placeholder="John Doe">
+                    </div>
+                </div>
+
+                <!-- Username -->
+                <div class="field">
+                    <label for="username">Username</label>
+                    <div class="input-box">
+                        <input type="text" id="username" required placeholder="johndoe">
+                    </div>
+                </div>
+
+                <!-- Email -->
+                <div class="field">
+                    <label for="email">Email</label>
+                    <div class="input-box">
+                        <input type="email" id="email" required placeholder="example@mail.com">
+                    </div>
+                </div>
+
+                <!-- Password -->
+                <div class="field">
+                    <label for="password">Password</label>
+                    <div class="input-box">
+                        <input type="password" id="password" required placeholder="••••••••">
+                    </div>
+
+                    <!-- Password Strength Meter & Checklist -->
+                    <div class="password-strength-container">
+                        <div class="strength-bar-bg">
+                            <div id="strengthBar" class="strength-bar"></div>
+                        </div>
+                        <span id="strengthText" class="strength-text">Password strength</span>
+
+                        <ul class="password-requirements">
+                            <li id="reqLength" class="req-item">At least 8 characters</li>
+                            <li id="reqCapital" class="req-item">At least 1 capital letter (A-Z)</li>
+                            <li id="reqNumber" class="req-item">At least 1 number (0-9)</li>
+                            <li id="reqSymbol" class="req-item">At least 1 special symbol (!@#$%^&*)</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Confirm Password -->
+                <div class="field">
+                    <label for="confirmPassword">Confirm Password</label>
+                    <div class="input-box">
+                        <input type="password" id="confirmPassword" required placeholder="••••••••">
+                    </div>
+                    <span id="matchText" class="match-text"></span>
+                </div>
+
+                <!-- Terms -->
+                <label class="terms">
+                    <input type="checkbox" required>
+                    <span class="custom-checkbox"></span>
+                    <span>I agree to the <a href="#">Terms & Conditions</a></span>
+                </label>
+
+                <!-- Register Button -->
+                <button type="submit" id="registerBtn" class="register-button">
+                    <span>Create Account</span>
+                    <span class="arrow">→</span>
+                </button>
+            </form>
+
+            <p class="login-link">
+                Already have an account?
+                <a href="login.html">Sign In</a>
+            </p>
+
+        </section>
+    </main>
+
+    <!-- Connect Script -->
+    <script src="../js/register.js">
+        window.addEventListener('DOMContentLoaded', () => {
+    if (localStorage.getItem('themePreference') === 'light') {
+        document.body.classList.add('light-theme');
+    }
+});
+    </script>
+
+</body>
+</html>

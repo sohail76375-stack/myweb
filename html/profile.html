@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Profile | MediCare</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/index.css">
+    <link rel="stylesheet" href="../css/patient.css">
+    <link rel="stylesheet" href="../css/billing.css">
+</head>
+
+<body>
+
+    <!-- =========================
+         TOP DASHBOARD NAV BAR
+    ========================== -->
+    <nav class="top-nav">
+        <a href="home.html">Home</a> |
+        <a href="login.html">Login</a> |
+        <a href="register.html">Register</a> |
+        <a href="patient.html">Patient Form</a> |
+        <a href="appointments.html">Appointments</a> |
+        <a href="billing.html">Billing</a> |
+        <a href="prescriptions.html">Prescriptions</a> |
+        <a href="profile.html">Profile</a> |
+        <a href="reports.html">Reports</a>
+    </nav>
+
+    <!-- =========================
+         BACKGROUND ANIMATIONS
+    ========================== -->
+    <div class="background">
+        <div class="glow glow-one"></div>
+        <div class="glow glow-two"></div>
+        <div class="glow glow-three"></div>
+        <div class="grid"></div>
+        <div class="wave wave-one"></div>
+        <div class="wave wave-two"></div>
+        <div class="wave wave-three"></div>
+        <div class="particle p1"></div>
+        <div class="particle p2"></div>
+        <div class="particle p3"></div>
+        <div class="particle p4"></div>
+        <div class="particle p5"></div>
+        <div class="particle p6"></div>
+        <div class="particle p7"></div>
+        <div class="particle p8"></div>
+    </div>
+
+    <!-- =========================
+         MAIN PROFILE LAYOUT
+    ========================== -->
+    <div class="dashboard-wrapper">
+
+        <!-- SIDEBAR -->
+        <aside class="sidebar-card">
+            <div class="brand">
+                <div class="logo-icon">✚</div>
+                <div>
+                    <h2>MediCare</h2>
+                    <span class="sub-text">Patient Portal</span>
+                </div>
+            </div>
+
+            <div class="nav-section">
+                <span class="menu-title">MAIN MENU</span>
+                <a href="home.html" class="nav-item"><span>🏠</span> Dashboard</a>
+                <a href="profile.html" class="nav-item active"><span>👤</span> My Profile</a>
+                <a href="appointments.html" class="nav-item"><span>📅</span> Appointments</a>
+                <a href="reports.html" class="nav-item"><span>📄</span> Medical Reports</a>
+                <a href="prescriptions.html" class="nav-item"><span>💊</span> Prescriptions</a>
+                <a href="billing.html" class="nav-item"><span>💳</span> Billing</a>
+            </div>
+
+            <div class="nav-section">
+                <span class="menu-title">SYSTEM</span>
+                <a href="settings.html" class="nav-item"><span>⚙️</span> Settings</a>
+                <a href="login.html" class="nav-item logout"><span>🚪</span> Logout</a>
+            </div>
+
+            <div class="help-box">
+                <p>🎧 <strong>Need Help?</strong></p>
+                <a href="#">Contact support →</a>
+            </div>
+        </aside>
+
+        <!-- MAIN CONTENT AREA -->
+        <main class="billing-content">
+
+            <!-- PAGE HEADER -->
+            <div class="content-header">
+                <div>
+                    <span class="badge">PATIENT ACCOUNT</span>
+                    <h1>My Profile</h1>
+                </div>
+            </div>
+
+            <!-- PROFILE CARD -->
+            <section class="patient-card" style="max-width: 100%; box-shadow: 0 0 30px rgba(0, 90, 255, 0.15);">
+                
+                <form id="profileForm" class="patient-grid">
+
+                    <!-- Profile Image Selection Area -->
+                    <div class="full-width" style="display: flex; align-items: center; gap: 20px; margin-bottom: 15px; background: rgba(11, 20, 38, 0.6); padding: 18px; border-radius: 16px; border: 1px solid rgba(65, 115, 175, 0.3);">
+                        <div style="position: relative;">
+                            <img id="profilePreview" src="https://via.placeholder.com/80/0b1426/38bdf8?text=USER" alt="Profile Picture" style="width: 75px; height: 75px; border-radius: 50%; object-fit: cover; border: 2px solid #0078ff;">
+                        </div>
+
+                        <div>
+                            <h3 style="margin: 0; color: #fff; font-size: 18px;">Profile Picture</h3>
+                            <p style="margin: 4px 0 10px; color: #7f8da5; font-size: 12px;">Select an image to update your profile photo</p>
+                            
+                            <!-- Hidden File Input -->
+                            <input type="file" id="imageInput" accept="image/*" style="display: none;">
+                            
+                            <!-- Trigger Button -->
+                            <button type="button" class="action-btn pay-btn" onclick="document.getElementById('imageInput').click();">
+                                📷 Select Image
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Full Name -->
+                    <div class="field">
+                        <label for="fullName">Full Name</label>
+                        <div class="input-box">
+                            <input type="text" id="fullName" value="Sohail Khan">
+                        </div>
+                    </div>
+
+                    <!-- Email -->
+                    <div class="field">
+                        <label for="email">Email Address</label>
+                        <div class="input-box">
+                            <input type="email" id="email" value="sohail@gmail.com">
+                        </div>
+                    </div>
+
+                    <!-- Phone Number -->
+                    <div class="field">
+                        <label for="phone">Phone Number</label>
+                        <div class="input-box">
+                            <input type="tel" id="phone" value="+92 300 1234567">
+                        </div>
+                    </div>
+
+                    <!-- Date of Birth -->
+                    <div class="field">
+                        <label for="dob">Date of Birth</label>
+                        <div class="input-box">
+                            <input type="date" id="dob" value="1998-05-15">
+                        </div>
+                    </div>
+
+                    <!-- Blood Group -->
+                    <div class="field">
+                        <label for="bloodGroup">Blood Group</label>
+                        <div class="input-box">
+                            <select id="bloodGroup">
+                                <option value="O+" selected>O+</option>
+                                <option value="A+">A+</option>
+                                <option value="B+">B+</option>
+                                <option value="AB+">AB+</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <!-- Gender -->
+                    <div class="field">
+                        <label for="gender">Gender</label>
+                        <div class="input-box">
+                            <select id="gender">
+                                <option value="Male" selected>Male</option>
+                                <option value="Female">Female</option>
+                                <option value="Other">Other</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <!-- Address -->
+                    <div class="field full-width">
+                        <label for="address">Residential Address</label>
+                        <div class="input-box">
+                            <textarea id="address" rows="2">House 123, Street 4, Quetta, Pakistan</textarea>
+                        </div>
+                    </div>
+
+                    <!-- Save Changes Button -->
+                    <div class="field full-width" style="margin-top: 10px;">
+                        <button type="submit" class="signin">
+                            <span>Save Profile Changes</span>
+                            <span class="arrow">→</span>
+                        </button>
+                    </div>
+
+                </form>
+
+            </section>
+
+        </main>
+
+    </div>
+
+    <!-- SCRIPT FOR PROFILE IMAGE SAVING -->
+    <script>
+        const imageInput = document.getElementById('imageInput');
+        const profilePreview = document.getElementById('profilePreview');
+        const profileForm = document.getElementById('profileForm');
+        const fullNameInput = document.getElementById('fullName');
+
+        // Load saved image & name on load
+        window.addEventListener('DOMContentLoaded', () => {
+            const savedImage = localStorage.getItem('userProfileImage');
+            if (savedImage && profilePreview) {
+                profilePreview.src = savedImage;
+            }
+
+            const savedName = localStorage.getItem('userFullName');
+            if (savedName && fullNameInput) {
+                fullNameInput.value = savedName;
+            }
+        });
+
+        // Instant image preview
+        if (imageInput && profilePreview) {
+            imageInput.addEventListener('change', function(e) {
+                const file = e.target.files[0];
+                if (file) {
+                    const reader = new FileReader();
+                    reader.onload = function(event) {
+                        profilePreview.src = event.target.result;
+                    };
+                    reader.readAsDataURL(file);
+                }
+            });
+        }
+
+        // Save profile data & image without page reload
+        if (profileForm) {
+            profileForm.addEventListener('submit', function(e) {
+                e.preventDefault();
+
+                if (profilePreview && profilePreview.src) {
+                    localStorage.setItem('userProfileImage', profilePreview.src);
+                }
+                if (fullNameInput && fullNameInput.value) {
+                    localStorage.setItem('userFullName', fullNameInput.value);
+                }
+
+                const button = this.querySelector("button[type='submit']");
+                const btnText = button.querySelector("span:first-child");
+
+                if (btnText) {
+                    btnText.textContent = "Profile Saved! ✓";
+                    button.style.background = "#22c55e";
+
+                    setTimeout(() => {
+                        btnText.textContent = "Save Profile Changes";
+                        button.style.background = "";
+                    }, 2000);
+                }
+            });
+        }
+        window.addEventListener('DOMContentLoaded', () => {
+    if (localStorage.getItem('themePreference') === 'light') {
+        document.body.classList.add('light-theme');
+    }
+});
+    </script>
+
+</body>
+
+</html>

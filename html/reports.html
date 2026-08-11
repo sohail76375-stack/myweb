@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Medical Reports | MediCare</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/index.css">
+    <link rel="stylesheet" href="../css/patient.css">
+    <link rel="stylesheet" href="../css/billing.css">
+</head>
+
+<body>
+
+    <!-- =========================
+         TOP DASHBOARD NAV BAR
+    ========================== -->
+    <!-- =========================
+     TOP DASHBOARD NAV BAR
+========================== -->
+<nav class="top-nav">
+    <a href="home.html">Home</a> |
+    <a href="login.html">Login</a> |
+    <a href="register.html">Register</a> |
+    <a href="patient.html">Patient Form</a> |
+    <a href="appointments.html">Appointments</a> |
+    <a href="billing.html">Billing</a> |
+    <a href="prescriptions.html">Prescriptions</a> |
+    <a href="profile.html">Profile</a> |
+    <a href="reports.html">Reports</a>
+</nav>
+
+    <!-- =========================
+         BACKGROUND ANIMATIONS
+    ========================== -->
+    <div class="background">
+        <div class="glow glow-one"></div>
+        <div class="glow glow-two"></div>
+        <div class="glow glow-three"></div>
+        <div class="grid"></div>
+        <div class="wave wave-one"></div>
+        <div class="wave wave-two"></div>
+        <div class="wave wave-three"></div>
+        <div class="particle p1"></div>
+        <div class="particle p2"></div>
+        <div class="particle p3"></div>
+        <div class="particle p4"></div>
+        <div class="particle p5"></div>
+        <div class="particle p6"></div>
+        <div class="particle p7"></div>
+        <div class="particle p8"></div>
+    </div>
+
+    <!-- =========================
+         MAIN REPORTS LAYOUT
+    ========================== -->
+    <div class="dashboard-wrapper">
+
+        <!-- SIDEBAR -->
+        <aside class="sidebar-card">
+            <div class="brand">
+                <div class="logo-icon">✚</div>
+                <div>
+                    <h2>MediCare</h2>
+                    <span class="sub-text">Patient Portal</span>
+                </div>
+            </div>
+
+            <div class="nav-section">
+                <span class="menu-title">MAIN MENU</span>
+                <a href="home.html" class="nav-item"><span>🏠</span> Dashboard</a>
+                <a href="profile.html" class="nav-item"><span>👤</span> My Profile</a>
+                <a href="appointments.html" class="nav-item"><span>📅</span> Appointments</a>
+                <a href="reports.html" class="nav-item active"><span>📄</span> Medical Reports</a>
+                <a href="prescriptions.html" class="nav-item"><span>💊</span> Prescriptions</a>
+                <a href="billing.html" class="nav-item"><span>💳</span> Billing</a>
+            </div>
+
+            <div class="nav-section">
+                <span class="menu-title">SYSTEM</span>
+                <a href="settings.html" class="nav-item"><span>⚙️</span> Settings</a>
+                <a href="login.html" class="nav-item logout"><span>🚪</span> Logout</a>
+            </div>
+
+            <div class="help-box">
+                <p>🎧 <strong>Need Help?</strong></p>
+                <a href="#">Contact support →</a>
+            </div>
+        </aside>
+
+        <!-- MAIN CONTENT AREA -->
+        <main class="billing-content">
+
+            <!-- PAGE HEADER -->
+            <div class="content-header">
+                <div>
+                    <span class="badge">RECORDS & DIAGNOSTICS</span>
+                    <h1>Medical Reports</h1>
+                </div>
+                
+                <div class="search-bar">
+                    <input type="text" placeholder="Search report or doctor...">
+                </div>
+            </div>
+
+            <!-- REPORTS TABLE CARD -->
+            <section class="table-card">
+                <table class="billing-table">
+                    <thead>
+                        <tr>
+                            <th>Report ID</th>
+                            <th>Date</th>
+                            <th>Report Name</th>
+                            <th>Doctor / Lab</th>
+                            <th>Status</th>
+                            <th>Action</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>#REP-9081</td>
+                            <td>Aug 08, 2026</td>
+                            <td>Blood Count (CBC) Test</td>
+                            <td>Agha Khan Lab</td>
+                            <td><span class="status-badge paid">Ready</span></td>
+                            <td><button class="action-btn">View PDF</button></td>
+                        </tr>
+                        <tr>
+                            <td>#REP-8820</td>
+                            <td>Jul 28, 2026</td>
+                            <td>Chest X-Ray Digital</td>
+                            <td>Dr. Sohail Radiology</td>
+                            <td><span class="status-badge paid">Ready</span></td>
+                            <td><button class="action-btn">View PDF</button></td>
+                        </tr>
+                        <tr>
+                            <td>#REP-9112</td>
+                            <td>Aug 10, 2026</td>
+                            <td>Lipid Profile Test</td>
+                            <td>Central Diagnostic Lab</td>
+                            <td><span class="status-badge pending">Processing</span></td>
+                            <td><button class="action-btn" disabled style="opacity: 0.5; cursor: not-allowed;">Pending</button></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </section>
+
+        </main>
+
+    </div>
+<script>
+    window.addEventListener('DOMContentLoaded', () => {
+    if (localStorage.getItem('themePreference') === 'light') {
+        document.body.classList.add('light-theme');
+    }
+});
+</script>
+</body>
+
+</html>

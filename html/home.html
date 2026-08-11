@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard | MediCare Hospital</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/index.css">
+    <link rel="stylesheet" href="../css/patient.css">
+    <link rel="stylesheet" href="../css/billing.css">
+</head>
+
+<body>
+
+    <!-- =========================
+         TOP DASHBOARD NAV BAR
+    ========================== -->
+    <nav class="top-nav">
+        <a href="home.html">Home</a> |
+        <a href="login.html">Login</a> |
+        <a href="register.html">Register</a> |
+        <a href="patient.html">Patient Form</a> |
+        <a href="appointments.html">Appointments</a> |
+        <a href="billing.html">Billing</a> |
+        <a href="prescriptions.html">Prescriptions</a> |
+        <a href="profile.html">Profile</a> |
+        <a href="reports.html">Reports</a>
+    </nav>
+
+    <!-- =========================
+         BACKGROUND ANIMATIONS
+    ========================== -->
+    <div class="background">
+        <div class="glow glow-one"></div>
+        <div class="glow glow-two"></div>
+        <div class="glow glow-three"></div>
+        <div class="grid"></div>
+        <div class="wave wave-one"></div>
+        <div class="wave wave-two"></div>
+        <div class="wave wave-three"></div>
+        <div class="particle p1"></div>
+        <div class="particle p2"></div>
+        <div class="particle p3"></div>
+        <div class="particle p4"></div>
+        <div class="particle p5"></div>
+        <div class="particle p6"></div>
+        <div class="particle p7"></div>
+        <div class="particle p8"></div>
+    </div>
+
+    <!-- =========================
+         MAIN DASHBOARD LAYOUT
+    ========================== -->
+    <div class="dashboard-wrapper">
+
+        <!-- SIDEBAR -->
+        <aside class="sidebar-card">
+            <div class="brand">
+                <div class="logo-icon">✚</div>
+                <div>
+                    <h2>MediCare</h2>
+                    <span class="sub-text">Patient Portal</span>
+                </div>
+            </div>
+
+            <!-- SIDEBAR USER PROFILE BRIEF -->
+            <div style="display: flex; align-items: center; gap: 12px; background: rgba(11, 20, 38, 0.7); padding: 12px; border-radius: 12px; border: 1px solid rgba(65, 115, 175, 0.3);">
+                <img class="user-avatar" src="https://via.placeholder.com/80/0b1426/38bdf8?text=USER" alt="Profile" style="width: 42px; height: 42px; border-radius: 50%; object-fit: cover; border: 2px solid #0078ff;">
+                <div style="overflow: hidden;">
+                    <h4 class="user-display-name" style="margin: 0; color: #fff; font-size: 13px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;">Sohail Khan</h4>
+                    <span style="color: #38bdf8; font-size: 11px;">ID: PAT-1002</span>
+                </div>
+            </div>
+
+            <div class="nav-section">
+                <span class="menu-title">MAIN MENU</span>
+                <a href="home.html" class="nav-item active"><span>🏠</span> Dashboard</a>
+                <a href="profile.html" class="nav-item"><span>👤</span> My Profile</a>
+                <a href="appointments.html" class="nav-item"><span>📅</span> Appointments</a>
+                <a href="reports.html" class="nav-item"><span>📄</span> Medical Reports</a>
+                <a href="prescriptions.html" class="nav-item"><span>💊</span> Prescriptions</a>
+                <a href="billing.html" class="nav-item"><span>💳</span> Billing</a>
+            </div>
+
+            <div class="nav-section">
+                <span class="menu-title">SYSTEM</span>
+                <a href="settings.html" class="nav-item"><span>⚙️</span> Settings</a>
+                <a href="login.html" class="nav-item logout"><span>🚪</span> Logout</a>
+            </div>
+
+            <div class="help-box">
+                <p>🎧 <strong>Need Help?</strong></p>
+                <a href="#">Contact support →</a>
+            </div>
+        </aside>
+
+        <!-- MAIN CONTENT AREA -->
+        <main class="billing-content">
+
+            <!-- TOP WELCOME BAR WITH USER PROFILE CARD -->
+            <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 15px; background: linear-gradient(145deg, rgba(8, 19, 38, 0.95), rgba(1, 7, 17, 0.98)); border: 1px solid rgba(35, 130, 255, 0.45); border-radius: 20px; padding: 18px 25px; box-shadow: 0 0 30px rgba(0, 90, 255, 0.15);">
+                <div>
+                    <span class="badge" style="font-size: 11px; letter-spacing: 2px;">ONLINE DASHBOARD</span>
+                    <h2 style="margin: 3px 0 0; font-size: 22px; color: #fff;">Welcome back, <span class="user-display-name" style="color: #38bdf8;">Sohail Khan</span> 👋</h2>
+                </div>
+
+                <!-- COOL PROFILE IMAGE CARD LINK -->
+                <a href="profile.html" style="display: flex; align-items: center; gap: 12px; text-decoration: none; background: #0b1426; padding: 8px 16px; border-radius: 30px; border: 1px solid rgba(56, 189, 248, 0.4); transition: all 0.3s ease;" onmouseover="this.style.borderColor='#38bdf8'; this.style.boxShadow='0 0 15px rgba(56, 189, 248, 0.3)';" onmouseout="this.style.borderColor='rgba(56, 189, 248, 0.4)'; this.style.boxShadow='none';">
+                    <img class="user-avatar" src="https://via.placeholder.com/80/0b1426/38bdf8?text=USER" alt="Profile Picture" style="width: 36px; height: 36px; border-radius: 50%; object-fit: cover; border: 1.5px solid #38bdf8;">
+                    <span class="user-display-name" style="color: #fff; font-size: 13px; font-weight: 600;">Sohail Khan</span>
+                    <span style="color: #38bdf8; font-size: 12px;">⚙️</span>
+                </a>
+            </div>
+
+            <!-- HERO DASHBOARD BANNER -->
+            <section class="patient-card" style="max-width: 100%; box-shadow: 0 0 30px rgba(0, 90, 255, 0.2); background: linear-gradient(135deg, rgba(8, 25, 55, 0.9), rgba(2, 10, 25, 0.95)); padding: 35px;">
+                <span class="badge" style="font-size: 12px; letter-spacing: 2.5px;">WELCOME TO MEDICARE</span>
+                <h1 style="font-size: 34px; margin: 10px 0 12px; line-height: 1.2;">Your Health Is Our <span style="color: #38bdf8;">Priority</span></h1>
+                <p style="color: #94a3b8; font-size: 15px; max-width: 650px; margin-bottom: 25px; line-height: 1.6;">
+                    Providing world-class healthcare with experienced doctors, modern diagnostic equipment, and compassionate patient care.
+                </p>
+
+                <!-- COOL ACTION BUTTONS -->
+                <div style="display: flex; gap: 15px; flex-wrap: wrap;">
+                    <a href="appointments.html" class="signin" style="padding: 12px 24px; font-size: 14px; width: auto; display: inline-flex; text-decoration: none; align-items: center; gap: 10px;">
+                        <span>Book Appointment</span>
+                        <span class="arrow">→</span>
+                    </a>
+                    <a href="patient.html" class="action-btn pay-btn" style="padding: 12px 22px; font-size: 14px; text-decoration: none; display: inline-flex; align-items: center; gap: 8px;">
+                        <span>📋 Register Patient</span>
+                    </a>
+                    <button class="action-btn" style="background: rgba(239, 68, 68, 0.2); border-color: rgba(239, 68, 68, 0.5); color: #f87171; padding: 12px 22px; font-size: 14px; font-weight: 600;">
+                        🚨 Emergency: 1122
+                    </button>
+                </div>
+            </section>
+
+            <!-- STATS QUICK OVERVIEW CARDS -->
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 18px;">
+                
+                <div class="table-card" style="padding: 20px; display: flex; align-items: center; gap: 15px;">
+                    <div class="logo-icon" style="background: rgba(0, 120, 255, 0.2); color: #38bdf8;">📅</div>
+                    <div>
+                        <span style="color: #7f8da5; font-size: 12px;">Upcoming Visit</span>
+                        <h3 style="margin: 3px 0 0; font-size: 18px; color: #fff;">Aug 15, 10:30 AM</h3>
+                    </div>
+                </div>
+
+                <div class="table-card" style="padding: 20px; display: flex; align-items: center; gap: 15px;">
+                    <div class="logo-icon" style="background: rgba(34, 197, 94, 0.2); color: #4ade80;">💊</div>
+                    <div>
+                        <span style="color: #7f8da5; font-size: 12px;">Active Prescriptions</span>
+                        <h3 style="margin: 3px 0 0; font-size: 18px; color: #fff;">2 Medications</h3>
+                    </div>
+                </div>
+
+                <div class="table-card" style="padding: 20px; display: flex; align-items: center; gap: 15px;">
+                    <div class="logo-icon" style="background: rgba(168, 85, 247, 0.2); color: #c084fc;">📄</div>
+                    <div>
+                        <span style="color: #7f8da5; font-size: 12px;">Diagnostic Reports</span>
+                        <h3 style="margin: 3px 0 0; font-size: 18px; color: #fff;">3 Available</h3>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- RECENT APPOINTMENTS QUICK TABLE -->
+            <section class="table-card">
+                <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 15px;">
+                    <h3 style="margin: 0; font-size: 18px; color: #fff;">Upcoming Appointments</h3>
+                    <a href="appointments.html" style="color: #38bdf8; text-decoration: none; font-size: 13px;">View All →</a>
+                </div>
+
+                <table class="billing-table">
+                    <thead>
+                        <tr>
+                            <th>Doctor</th>
+                            <th>Department</th>
+                            <th>Date & Time</th>
+                            <th>Status</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Dr. Sohail Khan</td>
+                            <td>Cardiology</td>
+                            <td>Aug 15, 2026 - 10:30 AM</td>
+                            <td><span class="status-badge paid">Confirmed</span></td>
+                        </tr>
+                        <tr>
+                            <td>Dr. Ayesha Rahman</td>
+                            <td>Neurology</td>
+                            <td>Aug 22, 2026 - 02:00 PM</td>
+                            <td><span class="status-badge pending">Pending</span></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </section>
+
+        </main>
+
+    </div>
+
+    <!-- SCRIPT TO LOAD SAVED PROFILE PICTURE AND NAME -->
+    <script>
+        window.addEventListener('DOMContentLoaded', () => {
+            // Retrieve saved image from LocalStorage
+            const savedImage = localStorage.getItem('userProfileImage');
+            if (savedImage) {
+                document.querySelectorAll('.user-avatar').forEach(img => {
+                    img.src = savedImage;
+                });
+            }
+
+            // Retrieve saved full name from LocalStorage (if stored)
+            const savedName = localStorage.getItem('userFullName');
+            if (savedName) {
+                document.querySelectorAll('.user-display-name').forEach(el => {
+                    el.textContent = savedName;
+                });
+            }
+        });
+        window.addEventListener('DOMContentLoaded', () => {
+    if (localStorage.getItem('themePreference') === 'light') {
+        document.body.classList.add('light-theme');
+    }
+});
+    </script>
+
+</body>
+
+</html>

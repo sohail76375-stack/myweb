@@ -1,0 +1,953 @@
+/* =========================================
+   RESET
+========================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,
+body {
+    width: 100%;
+    min-height: 100%;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+
+    color: #ffffff;
+
+    background: #02050b;
+
+    overflow: hidden;
+}
+
+
+/* =========================================
+   BACKGROUND
+========================================= */
+
+.background {
+    position: fixed;
+
+    inset: 0;
+
+    overflow: hidden;
+
+    z-index: -1;
+
+    background:
+        radial-gradient(
+            circle at 50% 45%,
+            #071a38 0%,
+            #030b18 40%,
+            #01040a 75%,
+            #000208 100%
+        );
+}
+
+
+/* =========================================
+   BLUE GLOW
+========================================= */
+
+.glow {
+    position: absolute;
+
+    border-radius: 50%;
+
+    pointer-events: none;
+
+    filter: blur(75px);
+}
+
+.glow-one {
+    width: 380px;
+    height: 380px;
+
+    left: -180px;
+    top: 5%;
+
+    background: #005cff;
+
+    opacity: 0.22;
+
+    animation: glowOne 9s ease-in-out infinite;
+}
+
+.glow-two {
+    width: 420px;
+    height: 420px;
+
+    right: -180px;
+    bottom: -150px;
+
+    background: #006eff;
+
+    opacity: 0.20;
+
+    animation: glowTwo 11s ease-in-out infinite;
+}
+
+.glow-three {
+    width: 250px;
+    height: 250px;
+
+    left: 42%;
+    top: -150px;
+
+    background: #008cff;
+
+    opacity: 0.10;
+}
+
+@keyframes glowOne {
+
+    0%,
+    100% {
+        transform: translate(0, 0);
+    }
+
+    50% {
+        transform: translate(30px, 20px);
+    }
+}
+
+@keyframes glowTwo {
+
+    0%,
+    100% {
+        transform: translate(0, 0);
+    }
+
+    50% {
+        transform: translate(-25px, -20px);
+    }
+}
+
+
+/* =========================================
+   GRID
+========================================= */
+
+.grid {
+    position: absolute;
+
+    width: 130%;
+    height: 60%;
+
+    left: -15%;
+    bottom: -10%;
+
+    background-image:
+
+        linear-gradient(
+            rgba(0, 110, 255, 0.11) 1px,
+            transparent 1px
+        ),
+
+        linear-gradient(
+            90deg,
+            rgba(0, 110, 255, 0.11) 1px,
+            transparent 1px
+        );
+
+    background-size: 55px 55px;
+
+    transform:
+        perspective(500px)
+        rotateX(60deg);
+
+    transform-origin: center bottom;
+
+    opacity: 0.3;
+}
+
+
+/* =========================================
+   WAVES
+========================================= */
+
+.wave {
+    position: absolute;
+
+    border-radius: 50%;
+
+    border: 2px solid rgba(0, 110, 255, 0.20);
+
+    pointer-events: none;
+}
+
+.wave-one {
+    width: 850px;
+    height: 280px;
+
+    left: -300px;
+    top: 25%;
+
+    transform: rotate(-20deg);
+
+    box-shadow:
+        0 0 30px rgba(0, 100, 255, 0.16);
+
+    animation: waveOne 10s ease-in-out infinite;
+}
+
+.wave-two {
+    width: 900px;
+    height: 300px;
+
+    right: -350px;
+    top: 45%;
+
+    transform: rotate(-20deg);
+
+    border-color: rgba(0, 140, 255, 0.22);
+
+    animation: waveTwo 12s ease-in-out infinite;
+}
+
+.wave-three {
+    width: 700px;
+    height: 220px;
+
+    left: 25%;
+    bottom: -120px;
+
+    transform: rotate(-20deg);
+
+    border-color: rgba(0, 180, 255, 0.12);
+}
+
+@keyframes waveOne {
+
+    0%,
+    100% {
+        transform:
+            rotate(-20deg)
+            translateY(0);
+    }
+
+    50% {
+        transform:
+            rotate(-18deg)
+            translateY(15px);
+    }
+}
+
+@keyframes waveTwo {
+
+    0%,
+    100% {
+        transform:
+            rotate(-20deg)
+            translateY(0);
+    }
+
+    50% {
+        transform:
+            rotate(-18deg)
+            translateY(-15px);
+    }
+}
+
+
+/* =========================================
+   PARTICLES
+========================================= */
+
+.particle {
+    position: absolute;
+
+    width: 4px;
+    height: 4px;
+
+    border-radius: 50%;
+
+    background: #168cff;
+
+    box-shadow:
+        0 0 8px #168cff;
+
+    animation:
+        particleMove 4s ease-in-out infinite;
+}
+
+.p1 {
+    left: 8%;
+    top: 20%;
+}
+
+.p2 {
+    left: 18%;
+    top: 70%;
+    animation-delay: 1s;
+}
+
+.p3 {
+    left: 30%;
+    top: 35%;
+    animation-delay: 2s;
+}
+
+.p4 {
+    left: 45%;
+    top: 12%;
+    animation-delay: 1.5s;
+}
+
+.p5 {
+    left: 70%;
+    top: 25%;
+    animation-delay: .5s;
+}
+
+.p6 {
+    left: 82%;
+    top: 40%;
+    animation-delay: 2s;
+}
+
+.p7 {
+    left: 92%;
+    top: 65%;
+    animation-delay: 3s;
+}
+
+.p8 {
+    left: 65%;
+    top: 80%;
+    animation-delay: 1s;
+}
+
+@keyframes particleMove {
+
+    0%,
+    100% {
+        opacity: .25;
+        transform: translateY(0);
+    }
+
+    50% {
+        opacity: 1;
+        transform: translateY(-15px);
+    }
+}
+
+
+/* =========================================
+   REGISTER AREA
+========================================= */
+
+.register-area {
+    width: 100%;
+    min-height: 100vh;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    padding: 25px;
+}
+
+
+/* =========================================
+   REGISTER CARD
+========================================= */
+
+.register-card {
+    width: 450px;
+
+    padding: 38px 42px;
+
+    border-radius: 22px;
+
+    background:
+        linear-gradient(
+            145deg,
+            rgba(8, 19, 38, 0.97),
+            rgba(1, 7, 17, 0.98)
+        );
+
+    border: 1px solid rgba(35, 130, 255, 0.55);
+
+    box-shadow:
+
+        0 0 30px rgba(0, 90, 255, 0.18),
+
+        0 25px 80px rgba(0, 0, 0, 0.85),
+
+        inset 0 0 30px rgba(0, 90, 255, 0.04);
+
+    animation: cardEnter .7s ease;
+}
+
+@keyframes cardEnter {
+
+    from {
+        opacity: 0;
+
+        transform:
+            translateY(25px)
+            scale(.97);
+    }
+
+    to {
+        opacity: 1;
+
+        transform:
+            translateY(0)
+            scale(1);
+    }
+}
+
+
+/* =========================================
+   LOGO
+========================================= */
+
+.logo {
+    width: 68px;
+    height: 68px;
+
+    margin: 0 auto 20px;
+
+    border-radius: 50%;
+
+    border: 1px solid rgba(0, 135, 255, 0.5);
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    box-shadow:
+
+        0 0 15px rgba(0, 110, 255, 0.3),
+
+        inset 0 0 15px rgba(0, 110, 255, 0.12);
+
+    animation: logoSpin 10s linear infinite;
+}
+
+.logo-shape {
+    width: 30px;
+    height: 30px;
+
+    position: relative;
+}
+
+.logo-shape::before,
+.logo-shape::after {
+    content: "";
+
+    position: absolute;
+
+    width: 25px;
+    height: 7px;
+
+    top: 12px;
+
+    border-radius: 5px;
+
+    background:
+        linear-gradient(
+            90deg,
+            #0066ff,
+            #25a5ff
+        );
+
+    box-shadow:
+        0 0 9px #0078ff;
+}
+
+.logo-shape::before {
+    left: 0;
+
+    transform: rotate(-50deg);
+}
+
+.logo-shape::after {
+    right: 0;
+
+    transform: rotate(50deg);
+}
+
+@keyframes logoSpin {
+
+    from {
+        transform: rotate(0);
+    }
+
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+
+/* =========================================
+   TITLE
+========================================= */
+
+h1 {
+    text-align: center;
+
+    font-size: 29px;
+
+    letter-spacing: -1px;
+
+    margin-bottom: 7px;
+}
+
+h1 span {
+    color: #168cff;
+
+    text-shadow:
+        0 0 15px rgba(0, 120, 255, .45);
+}
+
+.subtitle {
+    text-align: center;
+
+    color: #7f8da5;
+
+    font-size: 13px;
+
+    margin-bottom: 25px;
+}
+
+
+/* =========================================
+   FIELDS
+========================================= */
+
+.field {
+    margin-bottom: 16px;
+}
+
+.field label {
+    display: block;
+
+    color: #dbe6f5;
+
+    font-size: 12px;
+
+    font-weight: 600;
+
+    margin-bottom: 7px;
+}
+
+.input-box {
+    width: 100%;
+}
+
+.input-box input {
+    width: 100%;
+
+    height: 49px;
+
+    padding: 0 15px;
+
+    border-radius: 10px;
+
+    border: 1px solid rgba(65, 115, 175, .35);
+
+    outline: none;
+
+    background: #0b1426;
+
+    color: #ffffff;
+
+    font-size: 14px;
+
+    transition:
+        border-color .2s,
+        box-shadow .2s,
+        background .2s;
+}
+
+.input-box input:focus {
+    border-color: #087cff;
+
+    background: #0c1930;
+
+    box-shadow:
+        0 0 0 3px rgba(0, 110, 255, .07),
+        0 0 18px rgba(0, 110, 255, .12);
+}
+
+
+/* =========================================
+   TERMS
+========================================= */
+
+.terms {
+    display: flex;
+
+    align-items: center;
+
+    gap: 9px;
+
+    color: #8998ae;
+
+    font-size: 11px;
+
+    cursor: pointer;
+
+    margin:
+        4px 0 20px;
+}
+
+.terms input {
+    display: none;
+}
+
+.custom-checkbox {
+    flex-shrink: 0;
+
+    width: 17px;
+    height: 17px;
+
+    border-radius: 4px;
+
+    border: 1px solid #2674bd;
+
+    background: #071225;
+
+    position: relative;
+
+    transition:
+        background .2s,
+        border-color .2s;
+}
+
+.terms input:checked + .custom-checkbox {
+    background: #087cff;
+
+    border-color: #168cff;
+
+    box-shadow:
+        0 0 10px rgba(0, 120, 255, .35);
+}
+
+.terms input:checked + .custom-checkbox::after {
+    content: "✓";
+
+    position: absolute;
+
+    left: 3px;
+    top: 0;
+
+    color: white;
+
+    font-size: 12px;
+}
+
+.terms a {
+    color: #168cff;
+
+    text-decoration: none;
+}
+
+.terms a:hover {
+    text-decoration: underline;
+}
+
+
+/* =========================================
+   REGISTER BUTTON
+========================================= */
+
+.register-button {
+    width: 100%;
+    height: 52px;
+
+    border: none;
+
+    border-radius: 10px;
+
+    background:
+        linear-gradient(
+            110deg,
+            #003dcc,
+            #0078ff,
+            #129cff
+        );
+
+    color: white;
+
+    font-size: 14px;
+
+    font-weight: 700;
+
+    cursor: pointer;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    gap: 20px;
+
+    box-shadow:
+        0 10px 30px rgba(0, 92, 255, .25);
+
+    transition:
+        transform .2s,
+        box-shadow .2s;
+}
+
+.register-button:hover {
+    transform: translateY(-2px);
+
+    box-shadow:
+        0 15px 35px rgba(0, 105, 255, .4);
+}
+
+.register-button:active {
+    transform: translateY(0);
+}
+
+.arrow {
+    font-size: 20px;
+
+    transition:
+        transform .2s;
+}
+
+.register-button:hover .arrow {
+    transform: translateX(5px);
+}
+
+
+/* =========================================
+   LOGIN LINK
+========================================= */
+
+.login-link {
+    text-align: center;
+
+    color: #66758c;
+
+    font-size: 12px;
+
+    margin-top: 23px;
+}
+
+.login-link a {
+    color: #168cff;
+
+    text-decoration: none;
+
+    font-weight: 600;
+}
+
+.login-link a:hover {
+    text-decoration: underline;
+}
+
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 600px) {
+
+    body {
+        overflow-y: auto;
+    }
+
+    .register-area {
+        min-height: 100vh;
+
+        padding: 18px;
+    }
+
+    .register-card {
+        width: 100%;
+
+        padding: 30px 22px;
+
+        border-radius: 18px;
+    }
+
+    h1 {
+        font-size: 27px;
+    }
+
+    .wave-one {
+        left: -550px;
+    }
+
+    .wave-two {
+        right: -550px;
+    }
+}
+
+
+/* =========================================
+   REDUCE MOTION
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    *,
+    *::before {
+        animation: none !important;
+
+        transition: none !important;
+    }
+}
+/* =========================================
+   PASSWORD STRENGTH METER & CHECKLIST
+========================================= */
+
+.password-strength-container {
+    margin-top: 10px;
+    padding: 12px;
+    background: #071225;
+    border: 1px solid rgba(65, 115, 175, 0.35);
+    border-radius: 10px;
+}
+
+.strength-bar-bg {
+    width: 100%;
+    height: 6px;
+    background: #0b1426;
+    border-radius: 4px;
+    overflow: hidden;
+    margin-bottom: 6px;
+}
+
+.strength-bar {
+    height: 100%;
+    width: 0%;
+    background: #ef4444;
+    border-radius: 4px;
+    transition: width 0.3s ease, background-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.strength-text {
+    display: block;
+    font-size: 11px;
+    color: #7f8da5;
+    margin-bottom: 8px;
+    text-align: right;
+    font-weight: bold;
+}
+
+.password-requirements {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.req-item {
+    font-size: 11px;
+    color: #64738a;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    transition: color 0.2s ease;
+}
+
+.req-item::before {
+    content: "✕";
+    color: #ef4444;
+    font-weight: bold;
+}
+
+.req-item.valid {
+    color: #25a5ff;
+}
+
+.req-item.valid::before {
+    content: "✓";
+    color: #22c55e;
+}
+
+.match-text {
+    display: block;
+    font-size: 11px;
+    margin-top: 5px;
+    font-weight: bold;
+}
+
+.match-text.valid {
+    color: #22c55e;
+}
+
+.match-text.invalid {
+    color: #ef4444;
+}
+/* =========================================
+   GLOBAL SMOOTH SCROLLING & OVERFLOW FIX
+========================================= */
+
+/* Unlock smooth scrolling on HTML */
+html {
+    scroll-behavior: smooth !important;
+    height: 100% !important;
+    overflow-x: hidden !important;
+    overflow-y: auto !important;
+}
+
+/* Fix body overflow locking */
+body {
+    min-height: 100vh !important;
+    height: auto !important;
+    overflow-x: hidden !important;
+    overflow-y: auto !important; /* Overrides overflow: hidden */
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+    justify-content: flex-start !important;
+    position: relative !important;
+}
+
+/* Glassmorphism Blue Custom Scrollbar */
+::-webkit-scrollbar {
+    width: 10px;
+}
+
+::-webkit-scrollbar-track {
+    background: #030b18;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #0078ff;
+    border-radius: 8px;
+    border: 2px solid #030b18;
+    box-shadow: 0 0 10px rgba(0, 120, 255, 0.5);
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #168cff;
+}
+
+/* Register Container & Card Scaling */
+.register-area {
+    width: 100% !important;
+    min-height: 100vh !important;
+    height: auto !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    padding: 40px 20px !important;
+    box-sizing: border-box !important;
+}
+
+.register-card {
+    width: 100% !important;
+    max-width: 450px !important;
+    height: auto !important;
+    max-height: none !important;
+    overflow: visible !important; /* Prevents form elements from clipping */
+    margin: auto !important;
+}

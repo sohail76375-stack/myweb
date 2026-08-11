@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard | MediCare Portal</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link rel="stylesheet" href="../css/patient.css">
+    <link rel="stylesheet" href="../css/patient.css">
+</head>
+<body>
+<div class="container">
+
+    <!-- SIDEBAR NAVIGATION -->
+    <aside class="sidebar">
+        <div class="logo">
+            <div class="logo-icon"><i class="fa-solid fa-heart-pulse"></i></div>
+            <div>
+                <h2>MediCare</h2>
+                <span>Health System</span>
+            </div>
+        </div>
+
+        <nav class="navigation">
+            <p class="nav-title">MAIN MENU</p>
+            <ul>
+                <li class="active" onclick="location.href='dashboard.html'">
+                    <i class="fa-solid fa-house"></i><span>Dashboard</span>
+                </li>
+                <li onclick="location.href='profile.html'">
+                    <i class="fa-solid fa-user-gear"></i><span>My Profile</span>
+                </li>
+                <li onclick="location.href='appointment.html'">
+                    <i class="fa-solid fa-calendar-check"></i><span>Appointments</span>
+                </li>
+                <li onclick="location.href='reports.html'">
+                    <i class="fa-solid fa-file-waveform"></i><span>Medical Reports</span>
+                </li>
+                <li onclick="location.href='prescriptions.html'">
+                    <i class="fa-solid fa-pills"></i><span>Prescriptions</span>
+                </li>
+                <li onclick="location.href='billing.html'">
+                    <i class="fa-solid fa-wallet"></i><span>Billing & Invoices</span>
+                </li>
+            </ul>
+
+            <p class="nav-title settings-title">PREFERENCES</p>
+            <ul>
+                <li onclick="location.href='settings.html'">
+                    <i class="fa-solid fa-sliders"></i><span>Settings</span>
+                </li>
+                <li id="logoutBtn">
+                    <i class="fa-solid fa-arrow-right-from-bracket"></i><span>Log Out</span>
+                </li>
+            </ul>
+        </nav>
+
+        <div class="sidebar-bottom">
+            <div class="support-icon"><i class="fa-solid fa-headset"></i></div>
+            <div>
+                <strong>Support Desk</strong>
+                <small>24/7 Priority Help</small>
+            </div>
+            <i class="fa-solid fa-chevron-right"></i>
+        </div>
+    </aside>
+
+    <!-- MAIN CONTENT AREA -->
+    <main class="main">
+        <header class="topbar">
+            <div class="page-heading">
+                <span class="small-heading">PATIENT MANAGEMENT PORTAL</span>
+                <h1>Overview & Analytics</h1>
+            </div>
+            <div class="user-area">
+                <button class="notification" type="button" aria-label="Notifications">
+                    <i class="fa-regular fa-bell"></i>
+                    <span class="notification-dot"></span>
+                </button>
+                <div class="user">
+                    <img id="profileImage" src="../images/user.png" alt="Profile Picture">
+                    <div class="user-info">
+                        <strong id="patientName">Alex Mercer</strong>
+                        <span>Verified Account</span>
+                    </div>
+                    <i class="fa-solid fa-chevron-down"></i>
+                </div>
+            </div>
+        </header>
+
+        <!-- HERO WELCOME BANNER -->
+        <section class="welcome">
+            <div class="welcome-content">
+                <span class="welcome-label">REAL-TIME HEALTH MONITORING</span>
+                <h2>Welcome Back, <span id="welcomeName">Alex</span></h2>
+                <p>Track your upcoming appointments, review diagnostic reports, and manage active prescriptions seamlessly.</p>
+                <button class="primary-button" id="bookBtn" type="button">
+                    <i class="fa-solid fa-plus"></i> Schedule New Appointment
+                </button>
+            </div>
+            <div class="welcome-decoration">
+                <div class="pulse-circle">
+                    <i class="fa-solid fa-heart-pulse"></i>
+                </div>
+            </div>
+        </section>
+
+        <!-- METRICS / STATS OVERVIEW -->
+        <section class="stats">
+            <div class="stat-card">
+                <div class="stat-icon blue"><i class="fa-solid fa-calendar-check"></i></div>
+                <div class="stat-content">
+                    <span>Upcoming Visits</span>
+                    <strong id="appointmentCount">02</strong>
+                    <small class="positive"><i class="fa-solid fa-circle-info"></i> Next visit tomorrow</small>
+                </div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-icon cyan"><i class="fa-solid fa-user-doctor"></i></div>
+                <div class="stat-content">
+                    <span>Assigned Specialists</span>
+                    <strong>04</strong>
+                    <small>Primary care & Cardiology</small>
+                </div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-icon purple"><i class="fa-solid fa-file-medical"></i></div>
+                <div class="stat-content">
+                    <span>Lab Results</span>
+                    <strong>12</strong>
+                    <small class="positive"><i class="fa-solid fa-check"></i> All updated</small>
+                </div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-icon green"><i class="fa-solid fa-shield-heart"></i></div>
+                <div class="stat-content">
+                    <span>Overall Vitals</span>
+                    <strong>Optimal</strong>
+                    <small class="positive"><i class="fa-solid fa-circle-check"></i> Status stable</small>
+                </div>
+            </div>
+        </section>
+
+        <!-- DATA TABLES & ACTIONS GRID -->
+        <div class="content-grid">
+            <section class="appointments panel">
+                <div class="panel-header">
+                    <div>
+                        <span class="panel-label">TIMELINE</span>
+                        <h2>Recent & Upcoming Appointments</h2>
+                    </div>
+                    <a href="appointment.html">Manage All <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+                <div class="table-container">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Date & Time</th>
+                                <th>Doctor</th>
+                                <th>Department</th>
+                                <th>Status</th>
+                            </tr>
+                        </thead>
+                        <tbody id="appointmentTable">
+                            <!-- Populated via JavaScript -->
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+            <section class="quick-panel panel">
+                <div class="panel-header">
+                    <div>
+                        <span class="panel-label">SHORTCUTS</span>
+                        <h2>Quick Actions</h2>
+                    </div>
+                </div>
+                <div class="quick-actions">
+                    <button id="profileBtn" class="quick-action" type="button">
+                        <div class="quick-icon blue"><i class="fa-solid fa-user-pen"></i></div>
+                        <div>
+                            <strong>Account Profile</strong>
+                            <span>Update personal details</span>
+                        </div>
+                        <i class="fa-solid fa-chevron-right"></i>
+                    </button>
+                    <button id="reportBtn" class="quick-action" type="button">
+                        <div class="quick-icon purple"><i class="fa-solid fa-file-waveform"></i></div>
+                        <div>
+                            <strong>Diagnostic Reports</strong>
+                            <span>Download PDF records</span>
+                        </div>
+                        <i class="fa-solid fa-chevron-right"></i>
+                    </button>
+                    <button class="quick-action" type="button" onclick="location.href='prescriptions.html'">
+                        <div class="quick-icon cyan"><i class="fa-solid fa-pills"></i></div>
+                        <div>
+                            <strong>Active Prescriptions</strong>
+                            <span>Request refills</span>
+                        </div>
+                        <i class="fa-solid fa-chevron-right"></i>
+                    </button>
+                    <button class="quick-action" type="button" onclick="location.href='billing.html'">
+                        <div class="quick-icon green"><i class="fa-solid fa-receipt"></i></div>
+                        <div>
+                            <strong>Billing & Statements</strong>
+                            <span>Pay outstanding balance</span>
+                        </div>
+                        <i class="fa-solid fa-chevron-right"></i>
+                    </button>
+                </div>
+            </section>
+        </div>
+
+        <footer class="dashboard-footer">
+            <div><span class="online-dot"></span> System Status: Online</div>
+            <span>MediCare Health System &copy; 2026</span>
+        </footer>
+    </main>
+</div>
+
+<script src="../js/dashboard.js"></script>
+<script src="../js/sidebar.js"></script>
+</body>
+</html>

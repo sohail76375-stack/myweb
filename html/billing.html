@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Billing & Invoices | MediCare</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/index.css">
+    <link rel="stylesheet" href="../css/patient.css">
+    <link rel="stylesheet" href="../css/billing.css">
+</head>
+
+<body>
+
+    <!-- =========================
+         TOP DASHBOARD NAV BAR
+    ========================== -->
+    <nav class="top-nav">
+        <a href="home.html">Home</a> |
+        <a href="login.html">Login</a> |
+        <a href="register.html">Register</a> |
+        <a href="patient.html">Patient Form</a> |
+        <a href="appointments.html">Appointments</a> |
+        <a href="billing.html">Billing</a> |
+        <a href="prescriptions.html">Prescriptions</a> |
+        <a href="profile.html">Profile</a> |
+        <a href="reports.html">Reports</a>
+    </nav>
+
+    <!-- =========================
+         BACKGROUND ANIMATIONS
+    ========================== -->
+    <div class="background">
+        <div class="glow glow-one"></div>
+        <div class="glow glow-two"></div>
+        <div class="glow glow-three"></div>
+        <div class="grid"></div>
+        <div class="wave wave-one"></div>
+        <div class="wave wave-two"></div>
+        <div class="wave wave-three"></div>
+        <div class="particle p1"></div>
+        <div class="particle p2"></div>
+        <div class="particle p3"></div>
+        <div class="particle p4"></div>
+        <div class="particle p5"></div>
+        <div class="particle p6"></div>
+        <div class="particle p7"></div>
+        <div class="particle p8"></div>
+    </div>
+
+    <!-- =========================
+         MAIN BILLING LAYOUT
+    ========================== -->
+    <div class="dashboard-wrapper">
+
+        <!-- SIDEBAR -->
+        <aside class="sidebar-card">
+            <div class="brand">
+                <div class="logo-icon">✚</div>
+                <div>
+                    <h2>MediCare</h2>
+                    <span class="sub-text">Patient Portal</span>
+                </div>
+            </div>
+
+            <!-- USER PROFILE BRIEF -->
+            <div style="display: flex; align-items: center; gap: 12px; background: rgba(11, 20, 38, 0.7); padding: 12px; border-radius: 12px; border: 1px solid rgba(65, 115, 175, 0.3);">
+                <img class="user-avatar" src="https://via.placeholder.com/80/0b1426/38bdf8?text=USER" alt="Profile" style="width: 42px; height: 42px; border-radius: 50%; object-fit: cover; border: 2px solid #0078ff;">
+                <div style="overflow: hidden;">
+                    <h4 class="user-display-name" style="margin: 0; color: #fff; font-size: 13px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;">Sohail Khan</h4>
+                    <span style="color: #38bdf8; font-size: 11px;">ID: PAT-1002</span>
+                </div>
+            </div>
+
+            <div class="nav-section">
+                <span class="menu-title">MAIN MENU</span>
+                <a href="home.html" class="nav-item"><span>🏠</span> Dashboard</a>
+                <a href="profile.html" class="nav-item"><span>👤</span> My Profile</a>
+                <a href="appointments.html" class="nav-item"><span>📅</span> Appointments</a>
+                <a href="reports.html" class="nav-item"><span>📄</span> Medical Reports</a>
+                <a href="prescriptions.html" class="nav-item"><span>💊</span> Prescriptions</a>
+                <a href="billing.html" class="nav-item active"><span>💳</span> Billing</a>
+            </div>
+
+            <div class="nav-section">
+                <span class="menu-title">SYSTEM</span>
+                <a href="settings.html" class="nav-item"><span>⚙️</span> Settings</a>
+                <a href="login.html" class="nav-item logout"><span>🚪</span> Logout</a>
+            </div>
+
+            <div class="help-box">
+                <p>🎧 <strong>Need Help?</strong></p>
+                <a href="#">Contact support →</a>
+            </div>
+        </aside>
+
+        <!-- MAIN CONTENT AREA -->
+        <main class="billing-content">
+
+            <!-- PAGE HEADER -->
+            <div class="content-header">
+                <div>
+                    <span class="badge">FINANCIAL TRANSACTIONS</span>
+                    <h1>Billing & Invoices</h1>
+                </div>
+            </div>
+
+            <!-- BILLING SUMMARY CARDS (IN PKR) -->
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 18px; margin-bottom: 25px;">
+                
+                <div class="table-card" style="padding: 20px; display: flex; align-items: center; gap: 15px;">
+                    <div class="logo-icon" style="background: rgba(34, 197, 94, 0.2); color: #4ade80;">💳</div>
+                    <div>
+                        <span style="color: #7f8da5; font-size: 12px;">Total Paid</span>
+                        <h3 style="margin: 3px 0 0; font-size: 20px; color: #4ade80;">14,500 PKR</h3>
+                    </div>
+                </div>
+
+                <div class="table-card" style="padding: 20px; display: flex; align-items: center; gap: 15px;">
+                    <div class="logo-icon" style="background: rgba(234, 179, 8, 0.2); color: #facc15;">⏳</div>
+                    <div>
+                        <span style="color: #7f8da5; font-size: 12px;">Pending Amount</span>
+                        <h3 style="margin: 3px 0 0; font-size: 20px; color: #facc15;">3,000 PKR</h3>
+                    </div>
+                </div>
+
+                <div class="table-card" style="padding: 20px; display: flex; align-items: center; gap: 15px;">
+                    <div class="logo-icon" style="background: rgba(0, 120, 255, 0.2); color: #38bdf8;">🧾</div>
+                    <div>
+                        <span style="color: #7f8da5; font-size: 12px;">Total Invoices</span>
+                        <h3 style="margin: 3px 0 0; font-size: 20px; color: #fff;">4 Issued</h3>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- INVOICE HISTORY TABLE (IN PKR) -->
+            <section class="table-card">
+                <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 15px;">
+                    <h3 style="margin: 0; font-size: 18px; color: #fff;">Invoice History</h3>
+                </div>
+
+                <table class="billing-table">
+                    <thead>
+                        <tr>
+                            <th>Invoice ID</th>
+                            <th>Description</th>
+                            <th>Date</th>
+                            <th>Amount</th>
+                            <th>Status</th>
+                            <th>Action</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>#INV-2026-001</td>
+                            <td>Cardiology Consultation (Dr. Tariq Mahmood)</td>
+                            <td>Aug 05, 2026</td>
+                            <td>3,000 PKR</td>
+                            <td><span class="status-badge paid">Paid</span></td>
+                            <td><button class="action-btn">Download PDF</button></td>
+                        </tr>
+                        <tr>
+                            <td>#INV-2026-002</td>
+                            <td>CBC & Complete Blood Profile Test</td>
+                            <td>Aug 02, 2026</td>
+                            <td>2,500 PKR</td>
+                            <td><span class="status-badge paid">Paid</span></td>
+                            <td><button class="action-btn">Download PDF</button></td>
+                        </tr>
+                        <tr>
+                            <td>#INV-2026-003</td>
+                            <td>MRI Brain Scan (Diagnostic Dept)</td>
+                            <td>Jul 28, 2026</td>
+                            <td>9,000 PKR</td>
+                            <td><span class="status-badge paid">Paid</span></td>
+                            <td><button class="action-btn">Download PDF</button></td>
+                        </tr>
+                        <tr>
+                            <td>#INV-2026-004</td>
+                            <td>Neurology Consultation (Dr. Sadia Baloch)</td>
+                            <td>Aug 10, 2026</td>
+                            <td>3,000 PKR</td>
+                            <td><span class="status-badge pending">Unpaid</span></td>
+                            <td><button class="action-btn pay-btn" onclick="payInvoice(this)">Pay Now</button></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </section>
+
+        </main>
+
+    </div>
+
+    <!-- SCRIPT TO LOAD USER DATA AND HANDLE PAYMENTS -->
+    <script>
+        window.addEventListener('DOMContentLoaded', () => {
+            // Load saved Profile picture and Name
+            const savedImage = localStorage.getItem('userProfileImage');
+            if (savedImage) {
+                document.querySelectorAll('.user-avatar').forEach(img => img.src = savedImage);
+            }
+
+            const savedName = localStorage.getItem('userFullName');
+            if (savedName) {
+                document.querySelectorAll('.user-display-name').forEach(el => el.textContent = savedName);
+            }
+        });
+
+        // Simple Payment Action
+        function payInvoice(btn) {
+            if (confirm("Proceed to pay 3,000 PKR via Online Gateway?")) {
+                const statusTd = btn.closest('tr').querySelector('.status-badge');
+                statusTd.className = "status-badge paid";
+                statusTd.textContent = "Paid";
+                btn.className = "action-btn";
+                btn.textContent = "Download PDF";
+                btn.onclick = null;
+                alert("Payment of 3,000 PKR successful!");
+            }
+        }
+        window.addEventListener('DOMContentLoaded', () => {
+    if (localStorage.getItem('themePreference') === 'light') {
+        document.body.classList.add('light-theme');
+    }
+});
+    </script>
+
+</body>
+
+</html>

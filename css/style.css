@@ -1,0 +1,1058 @@
+/* =========================================
+   RESET
+========================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,
+body {
+    width: 100%;
+    min-height: 100%;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+
+    color: #ffffff;
+
+    background: #02050b;
+
+    overflow: hidden;
+}
+
+
+/* =========================================
+   BACKGROUND
+========================================= */
+
+.background {
+    position: fixed;
+
+    inset: 0;
+
+    overflow: hidden;
+
+    z-index: -1;
+
+    background:
+        radial-gradient(
+            circle at 50% 45%,
+            #071a38 0%,
+            #030b18 40%,
+            #01040a 75%,
+            #000208 100%
+        );
+}
+
+
+/* =========================================
+   BLUE GLOW
+========================================= */
+
+.glow {
+    position: absolute;
+
+    border-radius: 50%;
+
+    pointer-events: none;
+
+    filter: blur(75px);
+}
+
+.glow-one {
+    width: 380px;
+    height: 380px;
+
+    left: -180px;
+    top: 5%;
+
+    background: #005cff;
+
+    opacity: 0.22;
+
+    animation: glowOne 9s ease-in-out infinite;
+}
+
+.glow-two {
+    width: 420px;
+    height: 420px;
+
+    right: -180px;
+    bottom: -150px;
+
+    background: #006eff;
+
+    opacity: 0.20;
+
+    animation: glowTwo 11s ease-in-out infinite;
+}
+
+.glow-three {
+    width: 250px;
+    height: 250px;
+
+    left: 42%;
+    top: -150px;
+
+    background: #008cff;
+
+    opacity: 0.10;
+}
+
+@keyframes glowOne {
+
+    0%,
+    100% {
+        transform: translate(0, 0);
+    }
+
+    50% {
+        transform: translate(30px, 20px);
+    }
+}
+
+@keyframes glowTwo {
+
+    0%,
+    100% {
+        transform: translate(0, 0);
+    }
+
+    50% {
+        transform: translate(-25px, -20px);
+    }
+}
+
+
+/* =========================================
+   FUTURISTIC GRID
+========================================= */
+
+.grid {
+    position: absolute;
+
+    width: 130%;
+    height: 60%;
+
+    left: -15%;
+    bottom: -10%;
+
+    background-image:
+
+        linear-gradient(
+            rgba(0, 110, 255, 0.11) 1px,
+            transparent 1px
+        ),
+
+        linear-gradient(
+            90deg,
+            rgba(0, 110, 255, 0.11) 1px,
+            transparent 1px
+        );
+
+    background-size: 55px 55px;
+
+    transform:
+        perspective(500px)
+        rotateX(60deg);
+
+    transform-origin: center bottom;
+
+    opacity: 0.3;
+}
+
+
+/* =========================================
+   WAVES
+========================================= */
+
+.wave {
+    position: absolute;
+
+    border-radius: 50%;
+
+    border: 2px solid rgba(0, 110, 255, 0.20);
+
+    pointer-events: none;
+}
+
+.wave-one {
+    width: 850px;
+    height: 280px;
+
+    left: -300px;
+    top: 25%;
+
+    transform: rotate(-20deg);
+
+    box-shadow:
+        0 0 30px rgba(0, 100, 255, 0.16);
+
+    animation: waveOne 10s ease-in-out infinite;
+}
+
+.wave-two {
+    width: 900px;
+    height: 300px;
+
+    right: -350px;
+    top: 45%;
+
+    transform: rotate(-20deg);
+
+    border-color: rgba(0, 140, 255, 0.22);
+
+    animation: waveTwo 12s ease-in-out infinite;
+}
+
+.wave-three {
+    width: 700px;
+    height: 220px;
+
+    left: 25%;
+    bottom: -120px;
+
+    transform: rotate(-20deg);
+
+    border-color: rgba(0, 180, 255, 0.12);
+}
+
+@keyframes waveOne {
+
+    0%,
+    100% {
+        transform:
+            rotate(-20deg)
+            translateY(0);
+    }
+
+    50% {
+        transform:
+            rotate(-18deg)
+            translateY(15px);
+    }
+}
+
+@keyframes waveTwo {
+
+    0%,
+    100% {
+        transform:
+            rotate(-20deg)
+            translateY(0);
+    }
+
+    50% {
+        transform:
+            rotate(-18deg)
+            translateY(-15px);
+    }
+}
+
+
+/* =========================================
+   PARTICLES
+========================================= */
+
+.particle {
+    position: absolute;
+
+    width: 4px;
+    height: 4px;
+
+    border-radius: 50%;
+
+    background: #168cff;
+
+    box-shadow:
+        0 0 8px #168cff;
+
+    animation:
+        particleMove 4s ease-in-out infinite;
+}
+
+.p1 {
+    left: 8%;
+    top: 20%;
+}
+
+.p2 {
+    left: 18%;
+    top: 70%;
+    animation-delay: 1s;
+}
+
+.p3 {
+    left: 30%;
+    top: 35%;
+    animation-delay: 2s;
+}
+
+.p4 {
+    left: 45%;
+    top: 12%;
+    animation-delay: 1.5s;
+}
+
+.p5 {
+    left: 70%;
+    top: 25%;
+    animation-delay: .5s;
+}
+
+.p6 {
+    left: 82%;
+    top: 40%;
+    animation-delay: 2s;
+}
+
+.p7 {
+    left: 92%;
+    top: 65%;
+    animation-delay: 3s;
+}
+
+.p8 {
+    left: 65%;
+    top: 80%;
+    animation-delay: 1s;
+}
+
+@keyframes particleMove {
+
+    0%,
+    100% {
+        opacity: .25;
+        transform: translateY(0);
+    }
+
+    50% {
+        opacity: 1;
+        transform: translateY(-15px);
+    }
+}
+
+
+/* =========================================
+   LOGIN AREA
+========================================= */
+
+.login-area {
+    width: 100%;
+    height: 100vh;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    padding: 20px;
+}
+
+
+/* =========================================
+   LOGIN CARD
+========================================= */
+
+.login-card {
+    width: 430px;
+
+    padding: 42px;
+
+    border-radius: 22px;
+
+    background:
+        linear-gradient(
+            145deg,
+            rgba(8, 19, 38, 0.97),
+            rgba(1, 7, 17, 0.98)
+        );
+
+    border: 1px solid rgba(35, 130, 255, 0.55);
+
+    box-shadow:
+
+        0 0 30px rgba(0, 90, 255, 0.18),
+
+        0 25px 80px rgba(0, 0, 0, 0.85),
+
+        inset 0 0 30px rgba(0, 90, 255, 0.04);
+
+    animation: cardEnter .7s ease;
+}
+
+@keyframes cardEnter {
+
+    from {
+        opacity: 0;
+
+        transform:
+            translateY(25px)
+            scale(.97);
+    }
+
+    to {
+        opacity: 1;
+
+        transform:
+            translateY(0)
+            scale(1);
+    }
+}
+
+
+/* =========================================
+   LOGO
+========================================= */
+
+.logo {
+    width: 74px;
+    height: 74px;
+
+    margin: 0 auto 25px;
+
+    border-radius: 50%;
+
+    border: 1px solid rgba(0, 135, 255, 0.5);
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    box-shadow:
+
+        0 0 15px rgba(0, 110, 255, 0.3),
+
+        inset 0 0 15px rgba(0, 110, 255, 0.12);
+
+    animation: logoSpin 10s linear infinite;
+}
+
+.logo-shape {
+    width: 30px;
+    height: 30px;
+
+    position: relative;
+}
+
+.logo-shape::before,
+.logo-shape::after {
+    content: "";
+
+    position: absolute;
+
+    width: 25px;
+    height: 7px;
+
+    top: 12px;
+
+    border-radius: 5px;
+
+    background:
+        linear-gradient(
+            90deg,
+            #0066ff,
+            #25a5ff
+        );
+
+    box-shadow:
+        0 0 9px #0078ff;
+}
+
+.logo-shape::before {
+    left: 0;
+
+    transform: rotate(-50deg);
+}
+
+.logo-shape::after {
+    right: 0;
+
+    transform: rotate(50deg);
+}
+
+@keyframes logoSpin {
+
+    from {
+        transform: rotate(0);
+    }
+
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+
+/* =========================================
+   TITLE
+========================================= */
+
+h1 {
+    text-align: center;
+
+    font-size: 30px;
+
+    letter-spacing: -1px;
+
+    margin-bottom: 8px;
+}
+
+h1 span {
+    color: #168cff;
+
+    text-shadow:
+        0 0 15px rgba(0, 120, 255, .45);
+}
+
+.subtitle {
+    text-align: center;
+
+    color: #7f8da5;
+
+    font-size: 13px;
+
+    margin-bottom: 30px;
+}
+
+
+/* =========================================
+   INPUTS
+========================================= */
+
+.field {
+    margin-bottom: 19px;
+}
+
+.field label {
+    display: block;
+
+    color: #dbe6f5;
+
+    font-size: 12px;
+
+    font-weight: 600;
+
+    margin-bottom: 8px;
+}
+
+.password-top {
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+}
+
+.password-top a {
+    color: #168cff;
+
+    font-size: 11px;
+
+    text-decoration: none;
+
+    transition: color .2s;
+}
+
+.password-top a:hover {
+    color: #5db7ff;
+}
+
+.input-box {
+    width: 100%;
+}
+
+.input-box input {
+    width: 100%;
+
+    height: 52px;
+
+    padding: 0 15px;
+
+    border-radius: 10px;
+
+    border: 1px solid rgba(65, 115, 175, .35);
+
+    outline: none;
+
+    background:
+        #0b1426;
+
+    color: white;
+
+    font-size: 14px;
+
+    transition:
+        border-color .2s,
+        box-shadow .2s,
+        background .2s;
+}
+
+.input-box input:focus {
+    border-color: #087cff;
+
+    background: #0c1930;
+
+    box-shadow:
+        0 0 0 3px rgba(0, 110, 255, .07),
+        0 0 18px rgba(0, 110, 255, .12);
+}
+
+
+/* =========================================
+   REMEMBER ME
+========================================= */
+
+.remember {
+    display: flex;
+
+    align-items: center;
+
+    gap: 9px;
+
+    color: #8998ae;
+
+    font-size: 12px;
+
+    cursor: pointer;
+
+    margin:
+        2px 0 21px;
+}
+
+.remember input {
+    display: none;
+}
+
+.custom-checkbox {
+    width: 17px;
+    height: 17px;
+
+    border-radius: 4px;
+
+    border: 1px solid #2674bd;
+
+    background: #071225;
+
+    position: relative;
+
+    transition:
+        background .2s,
+        border-color .2s;
+}
+
+.remember input:checked + .custom-checkbox {
+    background: #087cff;
+
+    border-color: #168cff;
+
+    box-shadow:
+        0 0 10px rgba(0, 120, 255, .35);
+}
+
+.remember input:checked + .custom-checkbox::after {
+    content: "✓";
+
+    position: absolute;
+
+    left: 3px;
+    top: 0;
+
+    color: white;
+
+    font-size: 12px;
+}
+
+
+/* =========================================
+   SIGN IN BUTTON
+========================================= */
+
+.signin {
+    width: 100%;
+    height: 53px;
+
+    border: none;
+
+    border-radius: 10px;
+
+    background:
+        linear-gradient(
+            110deg,
+            #003dcc,
+            #0078ff,
+            #129cff
+        );
+
+    color: white;
+
+    font-size: 14px;
+
+    font-weight: 700;
+
+    cursor: pointer;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    gap: 20px;
+
+    box-shadow:
+        0 10px 30px rgba(0, 92, 255, .25);
+
+    transition:
+        transform .2s,
+        box-shadow .2s;
+}
+
+.signin:hover {
+    transform: translateY(-2px);
+
+    box-shadow:
+        0 15px 35px rgba(0, 105, 255, .4);
+}
+
+.signin:active {
+    transform: translateY(0);
+}
+
+.arrow {
+    font-size: 20px;
+
+    transition:
+        transform .2s;
+}
+
+.signin:hover .arrow {
+    transform: translateX(5px);
+}
+
+
+/* =========================================
+   DIVIDER
+========================================= */
+
+.divider {
+    display: flex;
+
+    align-items: center;
+
+    gap: 14px;
+
+    margin: 27px 0;
+
+    color: #64738a;
+
+    font-size: 10px;
+}
+
+.divider span {
+    flex: 1;
+
+    height: 1px;
+
+    background:
+        linear-gradient(
+            90deg,
+            transparent,
+            rgba(45, 91, 145, .5)
+        );
+}
+
+.divider span:last-child {
+    background:
+        linear-gradient(
+            90deg,
+            rgba(45, 91, 145, .5),
+            transparent
+        );
+}
+
+
+/* =========================================
+   GOOGLE BUTTON
+========================================= */
+
+.google {
+    width: 100%;
+
+    height: 50px;
+
+    border-radius: 10px;
+
+    border: 1px solid rgba(70, 112, 160, .35);
+
+    background:
+        #081326;
+
+    color: #dce5f1;
+
+    font-size: 13px;
+
+    cursor: pointer;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    gap: 12px;
+
+    transition:
+        border-color .2s,
+        background .2s,
+        transform .2s;
+}
+
+.google:hover {
+    border-color: rgba(0, 126, 255, .65);
+
+    background:
+        #0a1a35;
+
+    transform: translateY(-1px);
+}
+
+.google b {
+    color: #4285f4;
+
+    font-size: 17px;
+}
+
+
+/* =========================================
+   CREATE ACCOUNT
+========================================= */
+
+.register {
+    text-align: center;
+
+    color: #66758c;
+
+    font-size: 12px;
+
+    margin-top: 27px;
+}
+
+.register a {
+    color: #168cff;
+
+    text-decoration: none;
+
+    font-weight: 600;
+}
+
+.register a:hover {
+    text-decoration: underline;
+}
+
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 600px) {
+
+    body {
+        overflow-y: auto;
+    }
+
+    .login-area {
+        min-height: 100vh;
+
+        height: auto;
+
+        padding: 20px;
+    }
+
+    .login-card {
+        width: 100%;
+
+        padding: 32px 24px;
+
+        border-radius: 18px;
+    }
+
+    h1 {
+        font-size: 27px;
+    }
+
+    .wave-one {
+        left: -550px;
+    }
+
+    .wave-two {
+        right: -550px;
+    }
+}
+
+
+/* =========================================
+   REDUCE MOTION
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    *,
+    *::before,
+    *::after {
+        animation: none !important;
+
+        transition: none !important;
+    }
+}
+/* Ensure Create Account container is visible and styled clearly */
+.register {
+    text-align: center !important;
+    color: #a0aec0 !important;
+    font-size: 13px !important;
+    margin-top: 25px !important;
+    display: block !important;
+    visibility: visible !important;
+}
+
+.register a.create-account-link {
+    color: #168cff !important;
+    font-weight: 700 !important;
+    text-decoration: underline !important;
+    margin-left: 5px !important;
+    cursor: pointer !important;
+}
+
+.register a.create-account-link:hover {
+    color: #5db7ff !important;
+}
+/* =========================================
+   TOP DASHBOARD NAVIGATION STYLES
+========================================= */
+.top-nav {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    text-align: center;
+    padding: 14px 20px;
+    background: rgba(8, 19, 38, 0.85);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    z-index: 1000;
+    border-bottom: 1px solid rgba(0, 140, 255, 0.25);
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.4);
+}
+
+.top-nav a {
+    color: #8998ae;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 600;
+    margin: 0 8px;
+    transition: color 0.2s ease, text-shadow 0.2s ease;
+}
+
+.top-nav a:hover {
+    color: #38bdf8;
+    text-shadow: 0 0 10px rgba(56, 189, 248, 0.5);
+}
+/* =========================================
+   PATIENT DASHBOARD STYLES
+========================================= */
+
+body {
+    overflow-y: auto !important;
+}
+
+.dashboard-container {
+    width: 100%;
+    min-height: calc(100vh - 60px);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 80px 20px 40px;
+    box-sizing: border-box;
+}
+
+.patient-card {
+    width: 100%;
+    max-width: 850px;
+    padding: 40px;
+    border-radius: 22px;
+    background: linear-gradient(
+        145deg,
+        rgba(8, 19, 38, 0.95),
+        rgba(1, 7, 17, 0.98)
+    );
+    border: 1px solid rgba(35, 130, 255, 0.45);
+    box-shadow: 
+        0 0 35px rgba(0, 90, 255, 0.2),
+        0 25px 80px rgba(0, 0, 0, 0.85);
+    backdrop-filter: blur(12px);
+}
+
+.header-box {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+/* Grid layout for two side-by-side inputs */
+.patient-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 18px;
+}
+
+.full-width {
+    grid-column: span 2;
+}
+
+/* Input, Select, and Textarea dark styling */
+.patient-card input,
+.patient-card select,
+.patient-card textarea {
+    width: 100%;
+    padding: 12px 15px;
+    border-radius: 10px;
+    border: 1px solid rgba(65, 115, 175, 0.4);
+    background: #0b1426;
+    color: #ffffff !important;
+    font-size: 14px;
+    outline: none;
+    box-sizing: border-box;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.patient-card select option {
+    background-color: #0b1426;
+    color: #ffffff;
+}
+
+.patient-card input:focus,
+.patient-card select:focus,
+.patient-card textarea:focus {
+    border-color: #087cff;
+    box-shadow: 0 0 0 3px rgba(0, 110, 255, 0.15), 0 0 18px rgba(0, 110, 255, 0.2);
+}
+
+/* Calendar icon invert for dark theme */
+input[type="date"]::-webkit-calendar-picker-indicator {
+    filter: invert(1);
+    cursor: pointer;
+}
+
+/* Mobile Responsiveness */
+@media (max-width: 768px) {
+    .patient-grid {
+        grid-template-columns: 1fr;
+    }
+    .full-width {
+        grid-column: span 1;
+    }
+    .patient-card {
+        padding: 25px 20px;
+    }
+}

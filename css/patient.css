@@ -1,0 +1,97 @@
+/* =========================================
+   PATIENT DASHBOARD STYLES
+========================================= */
+
+body {
+    overflow-y: auto !important;
+}
+
+.dashboard-container {
+    width: 100%;
+    min-height: calc(100vh - 60px);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 80px 20px 40px;
+    box-sizing: border-box;
+}
+
+.patient-card {
+    width: 100%;
+    max-width: 850px;
+    padding: 40px;
+    border-radius: 22px;
+    background: linear-gradient(
+        145deg,
+        rgba(8, 19, 38, 0.95),
+        rgba(1, 7, 17, 0.98)
+    );
+    border: 1px solid rgba(35, 130, 255, 0.45);
+    box-shadow: 
+        0 0 35px rgba(0, 90, 255, 0.2),
+        0 25px 80px rgba(0, 0, 0, 0.85);
+    backdrop-filter: blur(12px);
+}
+
+.header-box {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+/* Grid layout for two side-by-side inputs */
+.patient-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 18px;
+}
+
+.full-width {
+    grid-column: span 2;
+}
+
+/* Input, Select, and Textarea dark styling */
+.patient-card input,
+.patient-card select,
+.patient-card textarea {
+    width: 100%;
+    padding: 12px 15px;
+    border-radius: 10px;
+    border: 1px solid rgba(65, 115, 175, 0.4);
+    background: #0b1426;
+    color: #ffffff !important;
+    font-size: 14px;
+    outline: none;
+    box-sizing: border-box;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.patient-card select option {
+    background-color: #0b1426;
+    color: #ffffff;
+}
+
+.patient-card input:focus,
+.patient-card select:focus,
+.patient-card textarea:focus {
+    border-color: #087cff;
+    box-shadow: 0 0 0 3px rgba(0, 110, 255, 0.15), 0 0 18px rgba(0, 110, 255, 0.2);
+}
+
+/* Calendar icon invert for dark theme */
+input[type="date"]::-webkit-calendar-picker-indicator {
+    filter: invert(1);
+    cursor: pointer;
+}
+
+/* Mobile Responsiveness */
+@media (max-width: 768px) {
+    .patient-grid {
+        grid-template-columns: 1fr;
+    }
+    .full-width {
+        grid-column: span 1;
+    }
+    .patient-card {
+        padding: 25px 20px;
+    }
+}

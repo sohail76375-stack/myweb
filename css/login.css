@@ -1,0 +1,838 @@
+/* =====================================================
+   MEDICARE HOSPITAL - DARK COOL BLUE LOGIN PAGE
+   ===================================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* CHANGE THIS IN style.css */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    color: #ffffff;
+    background: #02050b;
+    overflow: auto; /* Change from hidden to auto */
+}
+/* Centered Login Card Container */
+.login-card,
+.card,
+.container,
+form {
+    background: rgba(30, 41, 59, 0.85);
+    backdrop-filter: blur(12px);
+    width: 100%;
+    max-width: 420px;
+    padding: 40px 35px;
+    border-radius: 20px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.5), 0 0 20px rgba(56, 189, 248, 0.15);
+}
+
+/* Header & Subtitle */
+h1, h2 {
+    color: #f1f5f9;
+    font-size: 28px;
+    font-weight: 700;
+    margin-bottom: 8px;
+    text-align: center;
+}
+
+p.subtitle, .card > p {
+    color: #94a3b8;
+    font-size: 14px;
+    margin-bottom: 28px;
+    text-align: center;
+}
+
+/* Input Fields & Labels */
+.form-group {
+    margin-bottom: 20px;
+    display: flex;
+    flex-direction: column;
+}
+
+label {
+    font-size: 13px;
+    font-weight: 600;
+    color: #cbd5e1;
+    margin-bottom: 8px;
+}
+
+/* FIX: Input Text Visibility (Dark text on light background or Light text on dark bg) */
+input[type="text"],
+input[type="email"],
+input[type="password"] {
+    width: 100%;
+    padding: 12px 16px;
+    font-size: 14px;
+    color: #f8fafc !important; /* Visible Light Text */
+    background-color: #0f172a !important; /* Dark Input Box */
+    border: 1.5px solid #334155;
+    border-radius: 10px;
+    outline: none;
+    transition: all 0.25s ease;
+}
+
+input::placeholder {
+    color: #64748b;
+}
+
+input[type="text"]:focus,
+input[type="email"]:focus,
+input[type="password"]:focus {
+    border-color: #38bdf8;
+    box-shadow: 0 0 0 3px rgba(56, 189, 248, 0.25);
+    background-color: #1e293b !important;
+}
+
+/* Password Toggle Eye Icon */
+.password-wrapper {
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.password-wrapper input {
+    padding-right: 42px;
+}
+
+.toggle-btn,
+#togglePassword {
+    position: absolute;
+    right: 14px;
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+    color: #94a3b8;
+    user-select: none;
+}
+
+/* Buttons & Interactive Elements */
+button[type="submit"],
+#loginBtn,
+.btn-primary {
+    width: 100%;
+    padding: 13px;
+    background: linear-gradient(135deg, #0284c7 0%, #2563eb 100%);
+    color: #ffffff;
+    font-size: 15px;
+    font-weight: 600;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: all 0.25s ease;
+    box-shadow: 0 4px 14px rgba(2, 132, 199, 0.4);
+    margin-top: 10px;
+}
+
+button[type="submit"]:hover,
+#loginBtn:hover {
+    background: linear-gradient(135deg, #38bdf8 0%, #3b82f6 100%);
+    box-shadow: 0 6px 20px rgba(56, 189, 248, 0.5);
+    transform: translateY(-1px);
+}
+
+/* Footer Links */
+.footer-text,
+.login-link {
+    margin-top: 22px;
+    text-align: center;
+    font-size: 14px;
+    color: #94a3b8;
+}
+
+.footer-text a,
+.login-link a {
+    color: #38bdf8;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.footer-text a:hover,
+.login-link a:hover {
+    text-decoration: underline;
+}
+
+/* =====================================================
+   FINAL LAYOUT FIXES
+   ===================================================== */
+
+/* Keep the login screen perfectly centered in the viewport */
+html,
+body {
+    width: 100%;
+    min-height: 100%;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow-x: hidden;
+}
+
+/* Prevent generic form/container rules from shifting the login card */
+.login-card,
+.card,
+.login-container {
+    margin: 0 auto;
+}
+
+/* Make password and other entered text clearly visible */
+input,
+input[type="text"],
+input[type="email"],
+input[type="password"],
+textarea,
+select {
+    color: #ffffff !important;
+    -webkit-text-fill-color: #ffffff !important;
+    caret-color: #38bdf8 !important;
+    opacity: 1 !important;
+}
+
+input:autofill,
+input:-webkit-autofill,
+input:-webkit-autofill:hover,
+input:-webkit-autofill:focus,
+input:-webkit-autofill:active {
+    -webkit-text-fill-color: #ffffff !important;
+    -webkit-box-shadow: 0 0 0 1000px #0f172a inset !important;
+    box-shadow: 0 0 0 1000px #0f172a inset !important;
+    transition: background-color 9999s ease-in-out 0s;
+}
+
+/* Cool blue glow around the login panel */
+.login-card,
+.login-container {
+    position: relative;
+    isolation: isolate;
+}
+
+.login-card::before,
+.login-container::before {
+    content: "";
+    position: absolute;
+    inset: -1px;
+    border-radius: inherit;
+    pointer-events: none;
+    background: linear-gradient(
+        135deg,
+        rgba(56, 189, 248, 0.45),
+        transparent 35%,
+        rgba(37, 99, 235, 0.35)
+    );
+    z-index: -1;
+}
+
+/* =====================================================
+   DASHBOARD / NAVIGATION — KEEP IT AT THE TOP
+   ===================================================== */
+
+/* Common dashboard/header/nav selectors */
+.dashboard-header,
+.dashboard-navbar,
+.dashboard-nav,
+.dashboard-topbar,
+.navbar,
+.topbar,
+header.dashboard,
+.dashboard header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    width: 100%;
+    min-height: 64px;
+    z-index: 1000;
+}
+
+/* If the dashboard wrapper itself is used, start content below the top bar */
+.dashboard {
+    width: 100%;
+    min-height: 100vh;
+    margin: 0;
+    padding-top: 64px;
+}
+
+/* Remove common left/middle positioning that can push the dashboard sideways */
+.dashboard-header,
+.dashboard-navbar,
+.dashboard-nav,
+.dashboard-topbar,
+.navbar,
+.topbar {
+    margin-left: 0 !important;
+    margin-right: 0 !important;
+    transform: none !important;
+}
+
+/* Dashboard top bar styling */
+.dashboard-header,
+.dashboard-navbar,
+.dashboard-nav,
+.dashboard-topbar,
+.navbar,
+.topbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 24px;
+    background: rgba(15, 23, 42, 0.96);
+    border-bottom: 1px solid rgba(56, 189, 248, 0.18);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.35);
+    backdrop-filter: blur(14px);
+}
+
+/* Dashboard content should occupy the page normally */
+.dashboard-content,
+.dashboard-main,
+.main-content {
+    width: 100%;
+    margin: 0;
+    padding: 24px;
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+    body {
+        padding: 16px;
+    }
+
+    .login-card,
+    .card,
+    .container,
+    form {
+        max-width: 100%;
+        padding: 30px 22px;
+    }
+
+    .dashboard-header,
+    .dashboard-navbar,
+    .dashboard-nav,
+    .dashboard-topbar,
+    .navbar,
+    .topbar {
+        min-height: 58px;
+        padding: 0 16px;
+    }
+
+    .dashboard {
+        padding-top: 58px;
+    }
+}
+
+
+/* =====================================================
+   HARD FIX: LOGIN PAGE FIXED TO THE SCREEN
+   ===================================================== */
+
+html {
+    width: 100%;
+    height: 100%;
+    overflow-x: hidden;
+}
+
+body {
+    width: 100%;
+    min-width: 100%;
+    min-height: 100vh;
+    height: 100vh;
+    margin: 0;
+    padding: 0;
+    overflow: auto;
+    position: relative;
+}
+
+/* Center the complete login screen */
+.login-page,
+.login-screen,
+.login-wrapper,
+.login-container {
+    width: 100%;
+    min-height: 100vh;
+    height: 100vh;
+    margin: 0 !important;
+    padding: 24px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    box-sizing: border-box;
+}
+
+/* Keep the login card centered and prevent it from being clipped */
+.login-page .login-card,
+.login-screen .login-card,
+.login-wrapper .login-card,
+.login-container .login-card {
+    position: relative;
+    width: min(420px, calc(100vw - 48px));
+    max-width: 420px;
+    max-height: calc(100vh - 48px);
+    margin: 0 auto !important;
+    overflow-y: auto;
+    overflow-x: hidden;
+    flex-shrink: 0;
+}
+
+/* Make Create New / Register links visible and clickable */
+.create-new,
+.create-account,
+.register-link,
+.signup-link,
+.sign-up,
+.create-account-link,
+.new-account,
+.login-link,
+.footer-text {
+    display: block !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+    position: relative;
+    z-index: 20;
+}
+
+.create-new a,
+.create-account a,
+.register-link a,
+.signup-link a,
+.sign-up a,
+.create-account-link a,
+.new-account a,
+.login-link a,
+.footer-text a {
+    display: inline-block !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+    position: relative;
+    z-index: 21;
+    color: #38bdf8 !important;
+    pointer-events: auto !important;
+}
+
+/* Do not clip the bottom of the login card */
+.login-card,
+.card {
+    box-sizing: border-box;
+    overflow-y: auto;
+    scrollbar-width: thin;
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+    .login-page,
+    .login-screen,
+    .login-wrapper,
+    .login-container {
+        min-height: 100dvh;
+        height: auto;
+        min-height: 100vh;
+        padding: 16px;
+    }
+
+    .login-page .login-card,
+    .login-screen .login-card,
+    .login-wrapper .login-card,
+    .login-container .login-card,
+    .login-card,
+    .card {
+        width: calc(100vw - 32px);
+        max-width: 420px;
+        max-height: calc(100vh - 32px);
+        padding: 28px 20px;
+    }
+}
+
+
+/* =====================================================
+   FINAL LOGIN FORM SIZE + NO PAGE SCROLLING
+   ===================================================== */
+
+/* Login screen itself must fit the viewport */
+html,
+body {
+    width: 100%;
+    height: 100%;
+    min-height: 100%;
+    margin: 0;
+    overflow: hidden !important;
+}
+
+/* Compact centered login area */
+.login-page,
+.login-screen,
+.login-wrapper,
+.login-container {
+    width: 100%;
+    height: 100vh;
+    min-height: 100vh;
+    max-height: 100vh;
+    padding: 16px;
+    margin: 0 !important;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden !important;
+}
+
+/* Make login form/card registration-form sized */
+.login-page .login-card,
+.login-screen .login-card,
+.login-wrapper .login-card,
+.login-container .login-card,
+.login-card,
+.card {
+    width: 100%;
+    max-width: 380px;
+    height: auto;
+    max-height: calc(100vh - 32px);
+    padding: 28px 30px;
+    margin: 0 auto !important;
+    overflow: hidden !important;
+    box-sizing: border-box;
+}
+
+/* If the form itself is the login card */
+.login-page form,
+.login-screen form,
+.login-wrapper form,
+.login-container form {
+    width: 100%;
+    max-width: 380px;
+    height: auto;
+    max-height: calc(100vh - 32px);
+    padding: 28px 30px;
+    margin: 0 auto !important;
+    overflow: hidden !important;
+    box-sizing: border-box;
+}
+
+/* Keep fields compact like a registration form */
+.form-group {
+    margin-bottom: 14px;
+}
+
+label {
+    margin-bottom: 6px;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="password"] {
+    padding: 10px 14px;
+    min-height: 42px;
+}
+
+button[type="submit"],
+#loginBtn,
+.btn-primary {
+    padding: 11px;
+    margin-top: 6px;
+}
+
+/* Keep Create New visible without making the card too tall */
+.footer-text,
+.login-link,
+.create-new,
+.create-account,
+.register-link,
+.signup-link {
+    margin-top: 14px !important;
+    margin-bottom: 0 !important;
+    line-height: 1.3;
+}
+
+/* Smaller heading spacing */
+h1,
+h2 {
+    margin-bottom: 5px;
+}
+
+p.subtitle,
+.card > p {
+    margin-bottom: 18px;
+}
+
+/* Small screens: compact enough to fit without scrolling */
+@media (max-width: 600px) {
+    .login-page,
+    .login-screen,
+    .login-wrapper,
+    .login-container {
+        padding: 10px;
+    }
+
+    .login-page .login-card,
+    .login-screen .login-card,
+    .login-wrapper .login-card,
+    .login-container .login-card,
+    .login-card,
+    .card,
+    .login-page form,
+    .login-screen form,
+    .login-wrapper form,
+    .login-container form {
+        max-width: 360px;
+        max-height: calc(100vh - 20px);
+        padding: 22px 20px;
+    }
+
+    .form-group {
+        margin-bottom: 11px;
+    }
+
+    p.subtitle,
+    .card > p {
+        margin-bottom: 14px;
+    }
+}
+.register .create-account-link {
+    color: #168cff;
+    font-weight: bold;
+    text-decoration: underline;
+    margin-left: 4px;
+}
+
+.register .create-account-link:hover {
+    color: #5db7ff;
+}
+/* Ensure Create Account container is visible and styled clearly */
+.register {
+    text-align: center !important;
+    color: #a0aec0 !important;
+    font-size: 13px !important;
+    margin-top: 25px !important;
+    display: block !important;
+    visibility: visible !important;
+}
+
+.register a.create-account-link {
+    color: #168cff !important;
+    font-weight: 700 !important;
+    text-decoration: underline !important;
+    margin-left: 5px !important;
+    cursor: pointer !important;
+}
+
+.register a.create-account-link:hover {
+    color: #5db7ff !important;
+}
+/* Ensure Create Account container and link are strictly visible */
+.register {
+    text-align: center !important;
+    color: #8998ae !important;
+    font-size: 13px !important;
+    margin-top: 25px !important;
+    display: block !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+    position: relative !important;
+    z-index: 10 !important;
+}
+
+.register a.create-account-link {
+    color: #168cff !important;
+    font-weight: 700 !important;
+    text-decoration: underline !important;
+    margin-left: 5px !important;
+    cursor: pointer !important;
+    display: inline-block !important;
+    visibility: visible !important;
+}
+
+.register a.create-account-link:hover {
+    color: #5db7ff !important;
+}
+/* =========================================
+   FIXED SCREEN LAYOUT & SMOOTH SCROLLING
+========================================= */
+
+/* Enable Smooth Scrolling globally */
+html {
+    scroll-behavior: smooth !important;
+    height: 100%;
+    overflow-x: hidden;
+}
+
+body {
+    min-height: 100vh !important;
+    height: auto !important;
+    overflow-y: auto !important; /* Allow natural smooth scroll if card overflows viewport */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+}
+
+/* Styled Modern Smooth Scrollbar */
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: #030b18;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #168cff;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 140, 255, 0.5);
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #5db7ff;
+}
+
+/* Top Navigation Bar Styling */
+.top-nav {
+    width: 100%;
+    text-align: center;
+    padding: 15px 10px;
+    background: rgba(8, 19, 38, 0.7);
+    backdrop-filter: blur(10px);
+    z-index: 100;
+    position: relative;
+    border-bottom: 1px solid rgba(0, 140, 255, 0.2);
+}
+
+.top-nav a {
+    color: #8998ae;
+    text-decoration: none;
+    font-size: 13px;
+    margin: 0 5px;
+    transition: color 0.2s ease;
+}
+
+.top-nav a:hover {
+    color: #38bdf8;
+}
+
+/* Main Area Layout */
+.login-area {
+    width: 100%;
+    min-height: calc(100vh - 60px) !important;
+    height: auto !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    padding: 30px 20px !important;
+    box-sizing: border-box !important;
+}
+
+/* Login Card - Fit Screen & Overflow Unlocked */
+.login-card {
+    width: 100% !important;
+    max-width: 420px !important;
+    height: auto !important;
+    max-height: none !important;
+    overflow: visible !important; /* Prevents button clipping */
+    margin: auto !important;
+    padding: 35px 30px !important;
+}
+
+/* Feedback Message */
+#loginMessage {
+    text-align: center;
+    font-size: 13px;
+    font-weight: 600;
+    min-height: 20px;
+    margin-bottom: 12px;
+}
+
+/* Create Account Footer Link */
+.register {
+    text-align: center !important;
+    color: #8998ae !important;
+    font-size: 13px !important;
+    margin-top: 25px !important;
+    display: block !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+}
+
+.register a.create-account-link {
+    color: #168cff !important;
+    font-weight: 700 !important;
+    text-decoration: underline !important;
+    margin-left: 5px !important;
+    cursor: pointer !important;
+    transition: color 0.2s ease !important;
+}
+
+.register a.create-account-link:hover {
+    color: #5db7ff !important;
+}
+/* =========================================
+   GLOBAL SMOOTH SCROLL & LAYOUT UNLOCK
+========================================= */
+
+/* Unlock HTML & Body scrolling */
+html {
+    scroll-behavior: smooth !important;
+    height: 100% !important;
+    overflow-x: hidden !important;
+    overflow-y: auto !important; /* Fixes locked scrolling */
+}
+
+body {
+    min-height: 100vh !important;
+    height: auto !important;
+    overflow-x: hidden !important;
+    overflow-y: auto !important; /* Fixes locked scrolling */
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+    justify-content: flex-start !important;
+    position: relative !important;
+}
+
+/* Glassmorphism Blue Custom Scrollbar */
+::-webkit-scrollbar {
+    width: 10px;
+}
+
+::-webkit-scrollbar-track {
+    background: #030b18;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #0078ff;
+    border-radius: 8px;
+    border: 2px solid #030b18;
+    box-shadow: 0 0 10px rgba(0, 120, 255, 0.5);
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #168cff;
+}
+
+/* Card Container & Alignment */
+.login-area,
+.register-area,
+.main-wrapper {
+    width: 100% !important;
+    min-height: calc(100vh - 60px) !important;
+    height: auto !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    padding: 40px 20px !important;
+    box-sizing: border-box !important;
+}
+
+.login-card,
+.register-card,
+.card {
+    width: 100% !important;
+    max-width: 420px !important;
+    height: auto !important;
+    max-height: none !important;
+    overflow: visible !important; /* Ensures bottom elements aren't cut off */
+    margin: auto !important;
+}

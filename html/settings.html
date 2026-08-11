@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Settings | MediCare</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/index.css">
+    <link rel="stylesheet" href="../css/patient.css">
+    <link rel="stylesheet" href="../css/billing.css">
+
+    <style>
+        /* Light Theme Variable Overrides */
+        body.light-theme {
+            background-color: #f1f5f9 !important;
+            color: #0f172a !important;
+        }
+
+        body.light-theme .top-nav {
+            background: #ffffff !important;
+            border-bottom: 1px solid #cbd5e1 !important;
+        }
+
+        body.light-theme .top-nav a {
+            color: #1e293b !important;
+        }
+
+        body.light-theme .sidebar-card,
+        body.light-theme .table-card,
+        body.light-theme .patient-card,
+        body.light-theme .content-header {
+            background: #ffffff !important;
+            border-color: #cbd5e1 !important;
+            color: #0f172a !important;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05) !important;
+        }
+
+        body.light-theme h1, 
+        body.light-theme h2, 
+        body.light-theme h3, 
+        body.light-theme h4,
+        body.light-theme label {
+            color: #0f172a !important;
+        }
+
+        body.light-theme .input-box input,
+        body.light-theme .input-box select {
+            background: #f8fafc !important;
+            color: #0f172a !important;
+            border-color: #cbd5e1 !important;
+        }
+
+        body.light-theme .sub-text,
+        body.light-theme .menu-title {
+            color: #64748b !important;
+        }
+
+        body.light-theme .nav-item {
+            color: #334155 !important;
+        }
+
+        body.light-theme .nav-item.active {
+            background: #e0f2fe !important;
+            color: #0284c7 !important;
+        }
+
+        /* Cool Toggle Switch */
+        .switch {
+            position: relative;
+            display: inline-block;
+            width: 50px;
+            height: 26px;
+        }
+
+        .switch input {
+            opacity: 0;
+            width: 0;
+            height: 0;
+        }
+
+        .slider {
+            position: absolute;
+            cursor: pointer;
+            top: 0; left: 0; right: 0; bottom: 0;
+            background-color: #334155;
+            transition: .3s;
+            border-radius: 34px;
+        }
+
+        .slider:before {
+            position: absolute;
+            content: "";
+            height: 18px;
+            width: 18px;
+            left: 4px;
+            bottom: 4px;
+            background-color: white;
+            transition: .3s;
+            border-radius: 50%;
+        }
+
+        input:checked + .slider {
+            background-color: #0078ff;
+        }
+
+        input:checked + .slider:before {
+            transform: translateX(24px);
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- =========================
+         TOP DASHBOARD NAV BAR
+    ========================== -->
+    <nav class="top-nav">
+        <a href="home.html">Home</a> |
+        <a href="login.html">Login</a> |
+        <a href="register.html">Register</a> |
+        <a href="patient.html">Patient Form</a> |
+        <a href="appointments.html">Appointments</a> |
+        <a href="billing.html">Billing</a> |
+        <a href="prescriptions.html">Prescriptions</a> |
+        <a href="profile.html">Profile</a> |
+        <a href="reports.html">Reports</a>
+    </nav>
+
+    <!-- =========================
+         BACKGROUND ANIMATIONS
+    ========================== -->
+    <div class="background">
+        <div class="glow glow-one"></div>
+        <div class="glow glow-two"></div>
+        <div class="glow glow-three"></div>
+        <div class="grid"></div>
+    </div>
+
+    <!-- =========================
+         MAIN SETTINGS LAYOUT
+    ========================== -->
+    <div class="dashboard-wrapper">
+
+        <!-- SIDEBAR -->
+        <aside class="sidebar-card">
+            <div class="brand">
+                <div class="logo-icon">✚</div>
+                <div>
+                    <h2>MediCare</h2>
+                    <span class="sub-text">Patient Portal</span>
+                </div>
+            </div>
+
+            <!-- USER PROFILE BRIEF -->
+            <div style="display: flex; align-items: center; gap: 12px; background: rgba(11, 20, 38, 0.2); padding: 12px; border-radius: 12px; border: 1px solid rgba(65, 115, 175, 0.3);">
+                <img class="user-avatar" src="https://via.placeholder.com/80/0b1426/38bdf8?text=USER" alt="Profile" style="width: 42px; height: 42px; border-radius: 50%; object-fit: cover; border: 2px solid #0078ff;">
+                <div style="overflow: hidden;">
+                    <h4 class="user-display-name" style="margin: 0; color: #fff; font-size: 13px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;">Sohail Khan</h4>
+                    <span style="color: #38bdf8; font-size: 11px;">ID: PAT-1002</span>
+                </div>
+            </div>
+
+            <div class="nav-section">
+                <span class="menu-title">MAIN MENU</span>
+                <a href="home.html" class="nav-item"><span>🏠</span> Dashboard</a>
+                <a href="profile.html" class="nav-item"><span>👤</span> My Profile</a>
+                <a href="appointments.html" class="nav-item"><span>📅</span> Appointments</a>
+                <a href="reports.html" class="nav-item"><span>📄</span> Medical Reports</a>
+                <a href="prescriptions.html" class="nav-item"><span>💊</span> Prescriptions</a>
+                <a href="billing.html" class="nav-item"><span>💳</span> Billing</a>
+            </div>
+
+            <div class="nav-section">
+                <span class="menu-title">SYSTEM</span>
+                <a href="settings.html" class="nav-item active"><span>⚙️</span> Settings</a>
+                <a href="login.html" class="nav-item logout"><span>🚪</span> Logout</a>
+            </div>
+        </aside>
+
+        <!-- MAIN CONTENT AREA -->
+        <main class="billing-content">
+
+            <!-- PAGE HEADER -->
+            <div class="content-header">
+                <div>
+                    <span class="badge">PORTAL PREFERENCES</span>
+                    <h1>System Settings</h1>
+                </div>
+            </div>
+
+            <!-- 1. APPEARANCE & THEME SETTINGS -->
+            <section class="patient-card" style="max-width: 100%; margin-bottom: 25px;">
+                <h3 style="margin-top: 0; border-bottom: 1px solid rgba(255,255,255,0.1); padding-bottom: 10px;">🎨 Appearance & Theme</h3>
+                
+                <div style="display: flex; justify-content: space-between; align-items: center; padding: 12px 0;">
+                    <div>
+                        <strong>Light Theme Mode</strong>
+                        <p style="margin: 3px 0 0; font-size: 12px; opacity: 0.7;">Switch between Dark glowing theme and Clean Light theme</p>
+                    </div>
+                    <label class="switch">
+                        <input type="checkbox" id="themeToggle">
+                        <span class="slider"></span>
+                    </label>
+                </div>
+            </section>
+
+            <!-- 2. NOTIFICATIONS & ALERTS -->
+            <section class="patient-card" style="max-width: 100%; margin-bottom: 25px;">
+                <h3 style="margin-top: 0; border-bottom: 1px solid rgba(255,255,255,0.1); padding-bottom: 10px;">🔔 Notifications & SMS Reminders</h3>
+                
+                <div style="display: flex; justify-content: space-between; align-items: center; padding: 12px 0;">
+                    <div>
+                        <strong>Appointment Reminders (SMS)</strong>
+                        <p style="margin: 3px 0 0; font-size: 12px; opacity: 0.7;">Get SMS alerts 2 hours before your booked appointment</p>
+                    </div>
+                    <label class="switch">
+                        <input type="checkbox" checked>
+                        <span class="slider"></span>
+                    </label>
+                </div>
+
+                <div style="display: flex; justify-content: space-between; align-items: center; padding: 12px 0; border-top: 1px solid rgba(255,255,255,0.05);">
+                    <div>
+                        <strong>Email Lab Reports</strong>
+                        <p style="margin: 3px 0 0; font-size: 12px; opacity: 0.7;">Automatically receive PDFs of diagnostic lab reports via email</p>
+                    </div>
+                    <label class="switch">
+                        <input type="checkbox" checked>
+                        <span class="slider"></span>
+                    </label>
+                </div>
+            </section>
+
+            <!-- 3. SECURITY & CHANGE PASSWORD -->
+            <section class="patient-card" style="max-width: 100%;">
+                <h3 style="margin-top: 0; border-bottom: 1px solid rgba(255,255,255,0.1); padding-bottom: 10px;">🔒 Security & Password</h3>
+                
+                <form id="securityForm" class="patient-grid">
+                    <div class="field">
+                        <label>Current Password</label>
+                        <div class="input-box">
+                            <input type="password" placeholder="••••••••" required>
+                        </div>
+                    </div>
+
+                    <div class="field">
+                        <label>New Password</label>
+                        <div class="input-box">
+                            <input type="password" placeholder="Enter new password" required>
+                        </div>
+                    </div>
+
+                    <div class="field full-width">
+                        <button type="submit" class="signin" style="width: auto; padding: 10px 25px;">
+                            <span>Update Password</span>
+                            <span class="arrow">→</span>
+                        </button>
+                    </div>
+                </form>
+            </section>
+
+        </main>
+
+    </div>
+
+    <!-- GLOBAL SCRIPT FOR THEME SWITCHING AND DATA PERSISTENCE -->
+    <script>
+        const themeToggle = document.getElementById('themeToggle');
+
+        // Apply saved theme state on load
+        window.addEventListener('DOMContentLoaded', () => {
+            const currentTheme = localStorage.getItem('themePreference');
+            if (currentTheme === 'light') {
+                document.body.classList.add('light-theme');
+                if (themeToggle) themeToggle.checked = true;
+            }
+
+            // Load saved Profile Avatar and Name
+            const savedImage = localStorage.getItem('userProfileImage');
+            if (savedImage) {
+                document.querySelectorAll('.user-avatar').forEach(img => img.src = savedImage);
+            }
+
+            const savedName = localStorage.getItem('userFullName');
+            if (savedName) {
+                document.querySelectorAll('.user-display-name').forEach(el => el.textContent = savedName);
+            }
+        });
+
+        // Theme Toggle Listener
+        if (themeToggle) {
+            themeToggle.addEventListener('change', function() {
+                if (this.checked) {
+                    document.body.classList.add('light-theme');
+                    localStorage.setItem('themePreference', 'light');
+                } else {
+                    document.body.classList.remove('light-theme');
+                    localStorage.setItem('themePreference', 'dark');
+                }
+            });
+        }
+
+        // Security Form Handler
+        document.getElementById('securityForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert("Password successfully updated!");
+            this.reset();
+        });
+        
+    </script>
+
+</body>
+
+</html>

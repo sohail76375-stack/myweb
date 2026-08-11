@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Patient Management System</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/index.css">
+    <link rel="stylesheet" href="../css/patient.css">
+</head>
+
+<body>
+
+    <!-- =========================
+         TOP DASHBOARD NAV BAR
+    ========================== -->
+    <!-- =========================
+     TOP DASHBOARD NAV BAR
+========================== -->
+<nav class="top-nav">
+    <a href="home.html">Home</a> |
+    <a href="login.html">Login</a> |
+    <a href="register.html">Register</a> |
+    <a href="patient.html">Patient Form</a> |
+    <a href="appointments.html">Appointments</a> |
+    <a href="billing.html">Billing</a> |
+    <a href="prescriptions.html">Prescriptions</a> |
+    <a href="profile.html">Profile</a> |
+    <a href="reports.html">Reports</a>
+</nav>
+
+    <!-- =========================
+         BACKGROUND ANIMATIONS
+    ========================== -->
+    <div class="background">
+        <div class="glow glow-one"></div>
+        <div class="glow glow-two"></div>
+        <div class="glow glow-three"></div>
+        <div class="grid"></div>
+        <div class="wave wave-one"></div>
+        <div class="wave wave-two"></div>
+        <div class="wave wave-three"></div>
+        <div class="particle p1"></div>
+        <div class="particle p2"></div>
+        <div class="particle p3"></div>
+        <div class="particle p4"></div>
+        <div class="particle p5"></div>
+        <div class="particle p6"></div>
+        <div class="particle p7"></div>
+        <div class="particle p8"></div>
+    </div>
+
+    <!-- =========================
+         PATIENT REGISTRATION CARD
+    ========================== -->
+    <main class="dashboard-container">
+
+        <section class="patient-card">
+
+            <!-- Title -->
+            <div class="header-box">
+                <h1>Patient Management <span>System</span></h1>
+                <p class="subtitle">Patient Registration Portal</p>
+            </div>
+
+            <!-- Form -->
+            <form id="patientForm" class="patient-grid">
+
+                <!-- Patient ID -->
+                <div class="field">
+                    <label for="patientId">Patient ID</label>
+                    <div class="input-box">
+                        <input type="text" id="patientId" placeholder="e.g. PAT-1002" required>
+                    </div>
+                </div>
+
+                <!-- Full Name -->
+                <div class="field">
+                    <label for="fullName">Full Name</label>
+                    <div class="input-box">
+                        <input type="text" id="fullName" placeholder="Enter full name" required>
+                    </div>
+                </div>
+
+                <!-- Date of Birth -->
+                <div class="field">
+                    <label for="dob">Date of Birth</label>
+                    <div class="input-box">
+                        <input type="date" id="dob" required>
+                    </div>
+                </div>
+
+                <!-- Gender -->
+                <div class="field">
+                    <label for="gender">Gender</label>
+                    <div class="input-box">
+                        <select id="gender" required>
+                            <option value="" disabled selected>Select Gender</option>
+                            <option value="Male">Male</option>
+                            <option value="Female">Female</option>
+                            <option value="Other">Other</option>
+                        </select>
+                    </div>
+                </div>
+
+                <!-- Phone Number -->
+                <div class="field">
+                    <label for="phone">Phone Number</label>
+                    <div class="input-box">
+                        <input type="tel" id="phone" placeholder="Enter phone number" required>
+                    </div>
+                </div>
+
+                <!-- Email -->
+                <div class="field">
+                    <label for="email">Email</label>
+                    <div class="input-box">
+                        <input type="email" id="email" placeholder="Enter email address" required>
+                    </div>
+                </div>
+
+                <!-- Blood Group -->
+                <div class="field">
+                    <label for="bloodGroup">Blood Group</label>
+                    <div class="input-box">
+                        <select id="bloodGroup" required>
+                            <option value="" disabled selected>Select Blood Group</option>
+                            <option value="A+">A+</option>
+                            <option value="A-">A-</option>
+                            <option value="B+">B+</option>
+                            <option value="B-">B-</option>
+                            <option value="O+">O+</option>
+                            <option value="O-">O-</option>
+                            <option value="AB+">AB+</option>
+                            <option value="AB-">AB-</option>
+                        </select>
+                    </div>
+                </div>
+
+                <!-- Patient Status -->
+                <div class="field">
+                    <label for="status">Patient Status</label>
+                    <div class="input-box">
+                        <select id="status" required>
+                            <option value="Active">Active</option>
+                            <option value="Inactive">Inactive</option>
+                            <option value="Discharged">Discharged</option>
+                        </select>
+                    </div>
+                </div>
+
+                <!-- Address (Full Width) -->
+                <div class="field full-width">
+                    <label for="address">Address</label>
+                    <div class="input-box">
+                        <textarea id="address" rows="3" placeholder="Enter full residential address"></textarea>
+                    </div>
+                </div>
+
+                <!-- Medical History (Full Width) -->
+                <div class="field full-width">
+                    <label for="history">Medical History</label>
+                    <div class="input-box">
+                        <textarea id="history" rows="3" placeholder="Enter any prior conditions or notes"></textarea>
+                    </div>
+                </div>
+
+                <!-- Submit Button -->
+                <div class="field full-width">
+                    <button type="submit" class="signin">
+                        <span>Register Patient</span>
+                        <span class="arrow">→</span>
+                    </button>
+                </div>
+
+            </form>
+
+        </section>
+
+    </main>
+
+    <script src="../js/index.js"></script>
+    <!-- Place this right above </body> in patient.html -->
+    <script>
+        document.getElementById("patientForm").addEventListener("submit", function(event) {
+            // 1. Prevent default form submission / page refresh
+            event.preventDefault();
+
+            const button = this.querySelector("button[type='submit']");
+            const btnText = button.querySelector("span:first-child");
+
+            // 2. Show loading feedback
+            if (btnText) {
+                btnText.textContent = "Saving Patient...";
+            }
+
+            // 3. Simulate processing and redirect to the next dashboard page
+            setTimeout(function() {
+                // Change 'appointments.html' to whatever page you want to open next
+                window.location.href = "appointments.html"; 
+            }, 1000);
+        });
+        window.addEventListener('DOMContentLoaded', () => {
+    if (localStorage.getItem('themePreference') === 'light') {
+        document.body.classList.add('light-theme');
+    }
+});
+    </script>
+</body>
+</body>
+
+</html>

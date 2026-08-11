@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Appointments | MediCare</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/index.css">
+    <link rel="stylesheet" href="../css/patient.css">
+    <link rel="stylesheet" href="../css/billing.css">
+</head>
+
+<body>
+
+    <!-- =========================
+         TOP DASHBOARD NAV BAR
+    ========================== -->
+    <nav class="top-nav">
+        <a href="home.html">Home</a> |
+        <a href="login.html">Login</a> |
+        <a href="register.html">Register</a> |
+        <a href="patient.html">Patient Form</a> |
+        <a href="appointments.html">Appointments</a> |
+        <a href="billing.html">Billing</a> |
+        <a href="prescriptions.html">Prescriptions</a> |
+        <a href="profile.html">Profile</a> |
+        <a href="reports.html">Reports</a>
+    </nav>
+
+    <!-- =========================
+         BACKGROUND ANIMATIONS
+    ========================== -->
+    <div class="background">
+        <div class="glow glow-one"></div>
+        <div class="glow glow-two"></div>
+        <div class="glow glow-three"></div>
+        <div class="grid"></div>
+        <div class="wave wave-one"></div>
+        <div class="wave wave-two"></div>
+        <div class="wave wave-three"></div>
+        <div class="particle p1"></div>
+        <div class="particle p2"></div>
+        <div class="particle p3"></div>
+        <div class="particle p4"></div>
+        <div class="particle p5"></div>
+        <div class="particle p6"></div>
+        <div class="particle p7"></div>
+        <div class="particle p8"></div>
+    </div>
+
+    <!-- =========================
+         MAIN APPOINTMENTS LAYOUT
+    ========================== -->
+    <div class="dashboard-wrapper">
+
+        <!-- SIDEBAR -->
+        <aside class="sidebar-card">
+            <div class="brand">
+                <div class="logo-icon">✚</div>
+                <div>
+                    <h2>MediCare</h2>
+                    <span class="sub-text">Patient Portal</span>
+                </div>
+            </div>
+
+            <!-- USER PROFILE BRIEF -->
+            <div style="display: flex; align-items: center; gap: 12px; background: rgba(11, 20, 38, 0.7); padding: 12px; border-radius: 12px; border: 1px solid rgba(65, 115, 175, 0.3);">
+                <img class="user-avatar" src="https://via.placeholder.com/80/0b1426/38bdf8?text=USER" alt="Profile" style="width: 42px; height: 42px; border-radius: 50%; object-fit: cover; border: 2px solid #0078ff;">
+                <div style="overflow: hidden;">
+                    <h4 class="user-display-name" style="margin: 0; color: #fff; font-size: 13px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;">Sohail Khan</h4>
+                    <span style="color: #38bdf8; font-size: 11px;">ID: PAT-1002</span>
+                </div>
+            </div>
+
+            <div class="nav-section">
+                <span class="menu-title">MAIN MENU</span>
+                <a href="home.html" class="nav-item"><span>🏠</span> Dashboard</a>
+                <a href="profile.html" class="nav-item"><span>👤</span> My Profile</a>
+                <a href="appointments.html" class="nav-item active"><span>📅</span> Appointments</a>
+                <a href="reports.html" class="nav-item"><span>📄</span> Medical Reports</a>
+                <a href="prescriptions.html" class="nav-item"><span>💊</span> Prescriptions</a>
+                <a href="billing.html" class="nav-item"><span>💳</span> Billing</a>
+            </div>
+
+            <div class="nav-section">
+                <span class="menu-title">SYSTEM</span>
+                <a href="settings.html" class="nav-item"><span>⚙️</span> Settings</a>
+                <a href="login.html" class="nav-item logout"><span>🚪</span> Logout</a>
+            </div>
+
+            <div class="help-box">
+                <p>🎧 <strong>Need Help?</strong></p>
+                <a href="#">Contact support →</a>
+            </div>
+        </aside>
+
+        <!-- MAIN CONTENT AREA -->
+        <main class="billing-content">
+
+            <!-- PAGE HEADER -->
+            <div class="content-header">
+                <div>
+                    <span class="badge">DOCTORS & CONSULTATIONS</span>
+                    <h1>Book an Appointment</h1>
+                </div>
+                
+                <div class="search-bar">
+                    <input type="text" id="doctorSearch" placeholder="Search doctor or specialty...">
+                </div>
+            </div>
+
+            <!-- DOCTORS DIRECTORY GRID -->
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px; margin-bottom: 30px;">
+
+                <!-- DOCTOR 1 -->
+                <div class="table-card" style="padding: 22px; display: flex; flex-direction: column; justify-content: space-between; border: 1px solid rgba(56, 189, 248, 0.3); transition: all 0.3s ease;">
+                    <div>
+                        <div style="display: flex; align-items: center; gap: 15px; margin-bottom: 15px;">
+                            <img src="https://images.unsplash.com/photo-1622253692010-333f2da6031d?w=150&auto=format&fit=crop&q=80" alt="Dr. Tariq Mahmood" style="width: 65px; height: 65px; border-radius: 50%; object-fit: cover; border: 2px solid #38bdf8;">
+                            <div>
+                                <h3 style="margin: 0; color: #fff; font-size: 17px;">Dr. Tariq Mahmood</h3>
+                                <p style="margin: 3px 0 0; color: #38bdf8; font-size: 13px; font-weight: 500;">Cardiologist</p>
+                                <span style="font-size: 11px; color: #7f8da5;">Agha Khan Hospital, Karachi</span>
+                            </div>
+                        </div>
+
+                        <div style="background: rgba(11, 20, 38, 0.7); padding: 10px 14px; border-radius: 10px; margin-bottom: 15px; font-size: 13px;">
+                            <p style="margin: 0 0 5px; color: #94a3b8;">⏰ <strong>Available:</strong> Mon - Thu (10:00 AM - 02:00 PM)</p>
+                            <p style="margin: 0; color: #4ade80; font-weight: 600;">💳 Fee: 3,000 PKR</p>
+                        </div>
+                    </div>
+
+                    <button class="signin" style="width: 100%; padding: 10px; font-size: 13px; margin: 0;" onclick="bookDoctor('Dr. Tariq Mahmood', 'Cardiologist')">
+                        <span>Book Appointment</span>
+                        <span class="arrow">→</span>
+                    </button>
+                </div>
+
+                <!-- DOCTOR 2 -->
+                <div class="table-card" style="padding: 22px; display: flex; flex-direction: column; justify-content: space-between; border: 1px solid rgba(56, 189, 248, 0.3); transition: all 0.3s ease;">
+                    <div>
+                        <div style="display: flex; align-items: center; gap: 15px; margin-bottom: 15px;">
+                            <img src="https://images.unsplash.com/photo-1594824813566-78a9c3983287?w=150&auto=format&fit=crop&q=80" alt="Dr. Sadia Baloch" style="width: 65px; height: 65px; border-radius: 50%; object-fit: cover; border: 2px solid #38bdf8;">
+                            <div>
+                                <h3 style="margin: 0; color: #fff; font-size: 17px;">Dr. Sadia Baloch</h3>
+                                <p style="margin: 3px 0 0; color: #38bdf8; font-size: 13px; font-weight: 500;">Neurologist</p>
+                                <span style="font-size: 11px; color: #7f8da5;">Civil Hospital, Quetta</span>
+                            </div>
+                        </div>
+
+                        <div style="background: rgba(11, 20, 38, 0.7); padding: 10px 14px; border-radius: 10px; margin-bottom: 15px; font-size: 13px;">
+                            <p style="margin: 0 0 5px; color: #94a3b8;">⏰ <strong>Available:</strong> Tue - Sat (03:00 PM - 07:00 PM)</p>
+                            <p style="margin: 0; color: #4ade80; font-weight: 600;">💳 Fee: 3,000 PKR</p>
+                        </div>
+                    </div>
+
+                    <button class="signin" style="width: 100%; padding: 10px; font-size: 13px; margin: 0;" onclick="bookDoctor('Dr. Sadia Baloch', 'Neurologist')">
+                        <span>Book Appointment</span>
+                        <span class="arrow">→</span>
+                    </button>
+                </div>
+
+                <!-- DOCTOR 3 -->
+                <div class="table-card" style="padding: 22px; display: flex; flex-direction: column; justify-content: space-between; border: 1px solid rgba(56, 189, 248, 0.3); transition: all 0.3s ease;">
+                    <div>
+                        <div style="display: flex; align-items: center; gap: 15px; margin-bottom: 15px;">
+                            <img src="https://images.unsplash.com/photo-1537368910025-700350fe46c7?w=150&auto=format&fit=crop&q=80" alt="Dr. Imran Shah" style="width: 65px; height: 65px; border-radius: 50%; object-fit: cover; border: 2px solid #38bdf8;">
+                            <div>
+                                <h3 style="margin: 0; color: #fff; font-size: 17px;">Dr. Imran Shah</h3>
+                                <p style="margin: 3px 0 0; color: #38bdf8; font-size: 13px; font-weight: 500;">Dermatologist</p>
+                                <span style="font-size: 11px; color: #7f8da5;">Shifa International, Islamabad</span>
+                            </div>
+                        </div>
+
+                        <div style="background: rgba(11, 20, 38, 0.7); padding: 10px 14px; border-radius: 10px; margin-bottom: 15px; font-size: 13px;">
+                            <p style="margin: 0 0 5px; color: #94a3b8;">⏰ <strong>Available:</strong> Mon - Fri (05:00 PM - 09:00 PM)</p>
+                            <p style="margin: 0; color: #4ade80; font-weight: 600;">💳 Fee: 3,000 PKR</p>
+                        </div>
+                    </div>
+
+                    <button class="signin" style="width: 100%; padding: 10px; font-size: 13px; margin: 0;" onclick="bookDoctor('Dr. Imran Shah', 'Dermatologist')">
+                        <span>Book Appointment</span>
+                        <span class="arrow">→</span>
+                    </button>
+                </div>
+
+                <!-- DOCTOR 4 -->
+                <div class="table-card" style="padding: 22px; display: flex; flex-direction: column; justify-content: space-between; border: 1px solid rgba(56, 189, 248, 0.3); transition: all 0.3s ease;">
+                    <div>
+                        <div style="display: flex; align-items: center; gap: 15px; margin-bottom: 15px;">
+                            <img src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?w=150&auto=format&fit=crop&q=80" alt="Dr. Fatima Fatima" style="width: 65px; height: 65px; border-radius: 50%; object-fit: cover; border: 2px solid #38bdf8;">
+                            <div>
+                                <h3 style="margin: 0; color: #fff; font-size: 17px;">Dr. Fatima Ali</h3>
+                                <p style="margin: 3px 0 0; color: #38bdf8; font-size: 13px; font-weight: 500;">Pediatrician</p>
+                                <span style="font-size: 11px; color: #7f8da5;">Doctors Hospital, Lahore</span>
+                            </div>
+                        </div>
+
+                        <div style="background: rgba(11, 20, 38, 0.7); padding: 10px 14px; border-radius: 10px; margin-bottom: 15px; font-size: 13px;">
+                            <p style="margin: 0 0 5px; color: #94a3b8;">⏰ <strong>Available:</strong> Wed - Sun (11:00 AM - 03:00 PM)</p>
+                            <p style="margin: 0; color: #4ade80; font-weight: 600;">💳 Fee: 3,000 PKR</p>
+                        </div>
+                    </div>
+
+                    <button class="signin" style="width: 100%; padding: 10px; font-size: 13px; margin: 0;" onclick="bookDoctor('Dr. Fatima Ali', 'Pediatrician')">
+                        <span>Book Appointment</span>
+                        <span class="arrow">→</span>
+                    </button>
+                </div>
+
+            </div>
+
+            <!-- APPOINTMENTS SCHEDULE TABLE -->
+            <section class="table-card">
+                <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 15px;">
+                    <h3 style="margin: 0; font-size: 18px; color: #fff;">My Scheduled Appointments</h3>
+                </div>
+
+                <table class="billing-table">
+                    <thead>
+                        <tr>
+                            <th>Appt ID</th>
+                            <th>Doctor</th>
+                            <th>Department</th>
+                            <th>Date & Time</th>
+                            <th>Fee</th>
+                            <th>Status</th>
+                            <th>Action</th>
+                        </tr>
+                    </thead>
+                    <tbody id="appointmentTableBody">
+                        <tr>
+                            <td>#APT-1042</td>
+                            <td>Dr. Tariq Mahmood</td>
+                            <td>Cardiology</td>
+                            <td>Aug 15, 2026 - 10:30 AM</td>
+                            <td>3,000 PKR</td>
+                            <td><span class="status-badge paid">Confirmed</span></td>
+                            <td><button class="action-btn">View Details</button></td>
+                        </tr>
+                        <tr>
+                            <td>#APT-1089</td>
+                            <td>Dr. Sadia Baloch</td>
+                            <td>Neurology</td>
+                            <td>Aug 22, 2026 - 04:00 PM</td>
+                            <td>3,000 PKR</td>
+                            <td><span class="status-badge pending">Pending</span></td>
+                            <td><button class="action-btn pay-btn">Reschedule</button></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </section>
+
+        </main>
+
+    </div>
+
+    <!-- SCRIPT FOR DYNAMIC DATA AND BOOKING -->
+    <script>
+        window.addEventListener('DOMContentLoaded', () => {
+            // Load Profile Avatar and Name
+            const savedImage = localStorage.getItem('userProfileImage');
+            if (savedImage) {
+                document.querySelectorAll('.user-avatar').forEach(img => img.src = savedImage);
+            }
+
+            const savedName = localStorage.getItem('userFullName');
+            if (savedName) {
+                document.querySelectorAll('.user-display-name').forEach(el => el.textContent = savedName);
+            }
+        });
+
+        // Quick Booking Confirmation Alert
+        function bookDoctor(docName, spec) {
+            const randomId = Math.floor(1000 + Math.random() * 9000);
+            const table = document.getElementById('appointmentTableBody');
+
+            const newRow = `
+                <tr>
+                    <td>#APT-${randomId}</td>
+                    <td>${docName}</td>
+                    <td>${spec}</td>
+                    <td>Tomorrow - 11:00 AM</td>
+                    <td>3,000 PKR</td>
+                    <td><span class="status-badge pending">Requested</span></td>
+                    <td><button class="action-btn">View Details</button></td>
+                </tr>
+            `;
+
+            table.insertAdjacentHTML('afterbegin', newRow);
+            alert(`Appointment request for ${docName} (${spec}) submitted successfully! Fee: 3,000 PKR`);
+        }
+        window.addEventListener('DOMContentLoaded', () => {
+    if (localStorage.getItem('themePreference') === 'light') {
+        document.body.classList.add('light-theme');
+    }
+});
+    </script>
+
+</body>
+
+</html>

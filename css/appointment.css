@@ -1,0 +1,295 @@
+@import url("patient.css");
+
+.appointment-layout {
+    min-height: 100vh;
+
+    display: grid;
+
+    grid-template-columns:
+        330px 1fr;
+
+    position: relative;
+}
+
+/* =========================
+   LEFT PANEL
+========================= */
+
+.appointment-side {
+    margin: 18px;
+
+    padding: 32px 28px;
+
+    border-radius: 22px;
+
+    background:
+        linear-gradient(
+            150deg,
+            rgba(7, 20, 40, .96),
+            rgba(2, 8, 18, .98)
+        );
+
+    border:
+        1px solid rgba(30, 125, 255, .25);
+
+    box-shadow:
+        0 20px 60px rgba(0, 0, 0, .45);
+
+    display: flex;
+
+    flex-direction: column;
+}
+
+/* =========================
+   BRAND
+========================= */
+
+.back-brand {
+    display: flex;
+
+    align-items: center;
+
+    gap: 12px;
+
+    color: #fff;
+
+    text-decoration: none;
+}
+
+.back-brand b {
+    font-size: 18px;
+}
+
+.back-brand span {
+    display: block;
+
+    color: #667c9c;
+
+    font-size: 8px;
+
+    text-transform: uppercase;
+
+    letter-spacing: 1px;
+
+    margin-top: 3px;
+}
+
+/* =========================
+   SIDE CONTENT
+========================= */
+
+.side-copy {
+    margin-top: auto;
+
+    margin-bottom: auto;
+}
+
+.side-copy > span {
+    color: #168cff;
+
+    font-size: 8px;
+
+    font-weight: 700;
+
+    letter-spacing: 2px;
+}
+
+.side-copy h1 {
+    font-size: 29px;
+
+    line-height: 1.18;
+
+    margin: 12px 0;
+}
+
+.side-copy > p {
+    color: #7f92ac;
+
+    font-size: 11px;
+
+    line-height: 1.8;
+
+    margin-bottom: 25px;
+}
+
+.side-feature {
+    display: flex;
+
+    gap: 12px;
+
+    align-items: flex-start;
+
+    padding: 14px 0;
+
+    border-top:
+        1px solid rgba(70, 115, 170, .12);
+}
+
+.side-feature i {
+    color: #168cff;
+
+    margin-top: 2px;
+}
+
+.side-feature b {
+    display: block;
+
+    font-size: 10px;
+}
+
+.side-feature small {
+    display: block;
+
+    color: #596f89;
+
+    font-size: 8px;
+
+    margin-top: 4px;
+}
+
+/* =========================
+   MAIN
+========================= */
+
+.appointment-main {
+    padding:
+        55px 6vw;
+
+    display: flex;
+
+    flex-direction: column;
+
+    justify-content: center;
+}
+
+/* =========================
+   HEADER
+========================= */
+
+.form-head {
+    display: flex;
+
+    align-items: flex-end;
+
+    justify-content: space-between;
+
+    max-width: 850px;
+
+    width: 100%;
+
+    margin:
+        0 auto 18px;
+}
+
+.form-head h2 {
+    font-size: 28px;
+
+    margin: 6px 0;
+}
+
+.form-head p {
+    color: #70839c;
+
+    font-size: 10px;
+}
+
+.form-head a {
+    color: #168cff;
+
+    text-decoration: none;
+
+    font-size: 10px;
+}
+
+/* =========================
+   FORM CARD
+========================= */
+
+.appointment-card {
+    max-width: 850px;
+
+    width: 100%;
+
+    margin: auto;
+
+    padding: 28px;
+
+    border-radius: 20px;
+
+    background:
+        linear-gradient(
+            145deg,
+            rgba(8, 19, 38, .95),
+            rgba(2, 8, 17, .98)
+        );
+
+    border:
+        1px solid rgba(70, 115, 170, .2);
+
+    box-shadow:
+        0 20px 60px rgba(0, 0, 0, .35);
+}
+
+.appointment-card .form-grid {
+    display: grid;
+
+    grid-template-columns:
+        repeat(2, 1fr);
+
+    gap: 16px;
+}
+
+.input-group label {
+    display: block;
+
+    color: #8da0b8;
+
+    font-size: 9px;
+
+    font-weight: 600;
+
+    margin-bottom: 7px;
+}
+
+.input-group.full {
+    grid-column: 1 / -1;
+}
+
+.appointment-card .primary-button {
+    margin-top: 20px;
+}
+
+.appointment-card #message {
+    font-size: 10px;
+
+    margin-top: 12px;
+
+    color: #36d49a;
+}
+
+/* =========================
+   MOBILE
+========================= */
+
+@media (max-width: 900px) {
+
+    .appointment-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .appointment-side {
+        display: none;
+    }
+
+    .appointment-main {
+        padding: 30px 20px;
+    }
+
+    .appointment-card .form-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .input-group.full {
+        grid-column: auto;
+    }
+}
